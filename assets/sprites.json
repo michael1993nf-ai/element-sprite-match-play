@@ -1,0 +1,2777 @@
+{
+ "angler_attack": {
+  "h": 429,
+  "url": "assets/img/angler_attack.webp?v=1795917936",
+  "w": 600
+ },
+ "angler_defeat": {
+  "h": 356,
+  "url": "assets/img/angler_defeat.webp?v=1795917939",
+  "w": 600
+ },
+ "angler_hurt": {
+  "h": 528,
+  "url": "assets/img/angler_hurt.webp?v=1795917937",
+  "w": 600
+ },
+ "angler_idle": {
+  "h": 531,
+  "url": "assets/img/angler_idle.webp?v=1795917933",
+  "w": 600
+ },
+ "angler_windup": {
+  "h": 557,
+  "url": "assets/img/angler_windup.webp?v=1795917934",
+  "w": 600
+ },
+ "ankylo_attack": {
+  "h": 437,
+  "url": "assets/img/ankylo_attack.webp?v=1795918241",
+  "w": 600
+ },
+ "ankylo_defeat": {
+  "h": 334,
+  "url": "assets/img/ankylo_defeat.webp?v=1795918243",
+  "w": 600
+ },
+ "ankylo_hurt": {
+  "h": 458,
+  "url": "assets/img/ankylo_hurt.webp?v=1795918242",
+  "w": 600
+ },
+ "ankylo_idle": {
+  "h": 452,
+  "url": "assets/img/ankylo_idle.webp?v=1795918239",
+  "w": 600
+ },
+ "ankylo_windup": {
+  "h": 500,
+  "url": "assets/img/ankylo_windup.webp?v=1795918240",
+  "w": 600
+ },
+ "armadillo_attack": {
+  "h": 417,
+  "url": "assets/img/armadillo_attack.webp?v=1795904511",
+  "w": 600
+ },
+ "armadillo_defeat": {
+  "h": 370,
+  "url": "assets/img/armadillo_defeat.webp?v=1795904515",
+  "w": 600
+ },
+ "armadillo_hurt": {
+  "h": 591,
+  "url": "assets/img/armadillo_hurt.webp?v=1795904513",
+  "w": 600
+ },
+ "armadillo_idle": {
+  "h": 526,
+  "url": "assets/img/armadillo_idle.webp?v=1795903186",
+  "w": 600
+ },
+ "armadillo_windup": {
+  "h": 546,
+  "url": "assets/img/armadillo_windup.webp?v=1795904509",
+  "w": 600
+ },
+ "axolotl_attack": {
+  "h": 432,
+  "url": "assets/img/axolotl_attack.webp?v=1795917977",
+  "w": 600
+ },
+ "axolotl_defeat": {
+  "h": 330,
+  "url": "assets/img/axolotl_defeat.webp?v=1795917980",
+  "w": 600
+ },
+ "axolotl_hurt": {
+  "h": 580,
+  "url": "assets/img/axolotl_hurt.webp?v=1795917978",
+  "w": 600
+ },
+ "axolotl_idle": {
+  "h": 532,
+  "url": "assets/img/axolotl_idle.webp?v=1795917974",
+  "w": 600
+ },
+ "axolotl_windup": {
+  "h": 545,
+  "url": "assets/img/axolotl_windup.webp?v=1795917975",
+  "w": 600
+ },
+ "badger_attack": {
+  "h": 466,
+  "url": "assets/img/badger_attack.webp?v=1795918214",
+  "w": 600
+ },
+ "badger_defeat": {
+  "h": 372,
+  "url": "assets/img/badger_defeat.webp?v=1795918217",
+  "w": 600
+ },
+ "badger_hurt": {
+  "h": 522,
+  "url": "assets/img/badger_hurt.webp?v=1795918215",
+  "w": 600
+ },
+ "badger_idle": {
+  "h": 562,
+  "url": "assets/img/badger_idle.webp?v=1795918212",
+  "w": 600
+ },
+ "badger_windup": {
+  "h": 522,
+  "url": "assets/img/badger_windup.webp?v=1795918213",
+  "w": 600
+ },
+ "bat_attack": {
+  "h": 331,
+  "url": "assets/img/bat_attack.webp?v=1795904475",
+  "w": 600
+ },
+ "bat_defeat": {
+  "h": 285,
+  "url": "assets/img/bat_defeat.webp?v=1795904478",
+  "w": 600
+ },
+ "bat_hurt": {
+  "h": 406,
+  "url": "assets/img/bat_hurt.webp?v=1795904477",
+  "w": 600
+ },
+ "bat_idle": {
+  "h": 401,
+  "url": "assets/img/bat_idle.webp?v=1795902827",
+  "w": 600
+ },
+ "bat_windup": {
+  "h": 466,
+  "url": "assets/img/bat_windup.webp?v=1795904473",
+  "w": 600
+ },
+ "bear_attack": {
+  "h": 456,
+  "url": "assets/img/bear_attack.webp?v=1795918145",
+  "w": 600
+ },
+ "bear_defeat": {
+  "h": 376,
+  "url": "assets/img/bear_defeat.webp?v=1795918148",
+  "w": 600
+ },
+ "bear_hurt": {
+  "h": 565,
+  "url": "assets/img/bear_hurt.webp?v=1795918146",
+  "w": 600
+ },
+ "bear_idle": {
+  "h": 541,
+  "url": "assets/img/bear_idle.webp?v=1795918142",
+  "w": 600
+ },
+ "bear_windup": {
+  "h": 519,
+  "url": "assets/img/bear_windup.webp?v=1795918144",
+  "w": 600
+ },
+ "bee_attack": {
+  "h": 440,
+  "url": "assets/img/bee_attack.webp?v=1795918099",
+  "w": 600
+ },
+ "bee_defeat": {
+  "h": 463,
+  "url": "assets/img/bee_defeat.webp?v=1795918101",
+  "w": 600
+ },
+ "bee_hurt": {
+  "h": 531,
+  "url": "assets/img/bee_hurt.webp?v=1795918100",
+  "w": 600
+ },
+ "bee_idle": {
+  "h": 536,
+  "url": "assets/img/bee_idle.webp?v=1795918097",
+  "w": 600
+ },
+ "bee_windup": {
+  "h": 561,
+  "url": "assets/img/bee_windup.webp?v=1795918098",
+  "w": 600
+ },
+ "beetle_attack": {
+  "h": 473,
+  "url": "assets/img/beetle_attack.webp?v=1795904495",
+  "w": 600
+ },
+ "beetle_defeat": {
+  "h": 489,
+  "url": "assets/img/beetle_defeat.webp?v=1795904497",
+  "w": 600
+ },
+ "beetle_hurt": {
+  "h": 600,
+  "url": "assets/img/beetle_hurt.webp?v=1795904496",
+  "w": 509
+ },
+ "beetle_idle": {
+  "h": 600,
+  "url": "assets/img/beetle_idle.webp?v=1795903183",
+  "w": 567
+ },
+ "beetle_windup": {
+  "h": 518,
+  "url": "assets/img/beetle_windup.webp?v=1795904494",
+  "w": 600
+ },
+ "beluga_attack": {
+  "h": 453,
+  "url": "assets/img/beluga_attack.webp?v=1795918016",
+  "w": 600
+ },
+ "beluga_defeat": {
+  "h": 368,
+  "url": "assets/img/beluga_defeat.webp?v=1795918020",
+  "w": 600
+ },
+ "beluga_hurt": {
+  "h": 600,
+  "url": "assets/img/beluga_hurt.webp?v=1795918018",
+  "w": 573
+ },
+ "beluga_idle": {
+  "h": 600,
+  "url": "assets/img/beluga_idle.webp?v=1795918014",
+  "w": 577
+ },
+ "beluga_windup": {
+  "h": 600,
+  "url": "assets/img/beluga_windup.webp?v=1795918015",
+  "w": 553
+ },
+ "bg_ashwood": {
+  "h": 2560,
+  "url": "assets/img/bg_ashwood.webp?v=1795918322",
+  "w": 1440
+ },
+ "bg_canyon": {
+  "h": 2560,
+  "url": "assets/img/bg_canyon.webp?v=1795903187",
+  "w": 1440
+ },
+ "bg_castle": {
+  "h": 2560,
+  "url": "assets/img/bg_castle.webp?v=1795903187",
+  "w": 1440
+ },
+ "bg_dragonpeak": {
+  "h": 2560,
+  "url": "assets/img/bg_dragonpeak.webp?v=1795918322",
+  "w": 1440
+ },
+ "bg_forest": {
+  "h": 2560,
+  "url": "assets/img/bg_forest.webp?v=1795846311",
+  "w": 1440
+ },
+ "bg_forge": {
+  "h": 2560,
+  "url": "assets/img/bg_forge.webp?v=1795918322",
+  "w": 1440
+ },
+ "bg_grove": {
+  "h": 2560,
+  "url": "assets/img/bg_grove.webp?v=1795903187",
+  "w": 1440
+ },
+ "bg_harbor": {
+  "h": 2560,
+  "url": "assets/img/bg_harbor.webp?v=1795903187",
+  "w": 1440
+ },
+ "bg_icecave": {
+  "h": 2560,
+  "url": "assets/img/bg_icecave.webp?v=1795918323",
+  "w": 1440
+ },
+ "bg_lagoon": {
+  "h": 2560,
+  "url": "assets/img/bg_lagoon.webp?v=1795846311",
+  "w": 1440
+ },
+ "bg_meadow": {
+  "h": 2560,
+  "url": "assets/img/bg_meadow.webp?v=1795918323",
+  "w": 1440
+ },
+ "bg_mine": {
+  "h": 2560,
+  "url": "assets/img/bg_mine.webp?v=1795903188",
+  "w": 1440
+ },
+ "bg_mountain": {
+  "h": 2560,
+  "url": "assets/img/bg_mountain.webp?v=1795918324",
+  "w": 1440
+ },
+ "bg_pond": {
+  "h": 2560,
+  "url": "assets/img/bg_pond.webp?v=1795918323",
+  "w": 1440
+ },
+ "bg_quarry": {
+  "h": 2560,
+  "url": "assets/img/bg_quarry.webp?v=1795918324",
+  "w": 1440
+ },
+ "bg_reef": {
+  "h": 2560,
+  "url": "assets/img/bg_reef.webp?v=1795918322",
+  "w": 1440
+ },
+ "bg_swamp": {
+  "h": 2560,
+  "url": "assets/img/bg_swamp.webp?v=1795918324",
+  "w": 1440
+ },
+ "bg_temple": {
+  "h": 2560,
+  "url": "assets/img/bg_temple.webp?v=1795918324",
+  "w": 1440
+ },
+ "bg_treetop": {
+  "h": 2560,
+  "url": "assets/img/bg_treetop.webp?v=1795918323",
+  "w": 1440
+ },
+ "bg_volcano": {
+  "h": 2560,
+  "url": "assets/img/bg_volcano.webp?v=1795846311",
+  "w": 1440
+ },
+ "bison_attack": {
+  "h": 471,
+  "url": "assets/img/bison_attack.webp?v=1795918281",
+  "w": 600
+ },
+ "bison_defeat": {
+  "h": 390,
+  "url": "assets/img/bison_defeat.webp?v=1795918284",
+  "w": 600
+ },
+ "bison_hurt": {
+  "h": 556,
+  "url": "assets/img/bison_hurt.webp?v=1795918282",
+  "w": 600
+ },
+ "bison_idle": {
+  "h": 540,
+  "url": "assets/img/bison_idle.webp?v=1795918279",
+  "w": 600
+ },
+ "bison_windup": {
+  "h": 600,
+  "url": "assets/img/bison_windup.webp?v=1795918280",
+  "w": 513
+ },
+ "boar_attack": {
+  "h": 404,
+  "url": "assets/img/boar_attack.webp?v=1795917809",
+  "w": 600
+ },
+ "boar_defeat": {
+  "h": 360,
+  "url": "assets/img/boar_defeat.webp?v=1795917812",
+  "w": 600
+ },
+ "boar_hurt": {
+  "h": 600,
+  "url": "assets/img/boar_hurt.webp?v=1795917810",
+  "w": 551
+ },
+ "boar_idle": {
+  "h": 597,
+  "url": "assets/img/boar_idle.webp?v=1795917806",
+  "w": 600
+ },
+ "boar_windup": {
+  "h": 600,
+  "url": "assets/img/boar_windup.webp?v=1795917807",
+  "w": 524
+ },
+ "broccoli_attack": {
+  "h": 528,
+  "url": "assets/img/broccoli_attack.webp?v=1795918151",
+  "w": 600
+ },
+ "broccoli_defeat": {
+  "h": 442,
+  "url": "assets/img/broccoli_defeat.webp?v=1795918153",
+  "w": 600
+ },
+ "broccoli_hurt": {
+  "h": 593,
+  "url": "assets/img/broccoli_hurt.webp?v=1795918152",
+  "w": 600
+ },
+ "broccoli_idle": {
+  "h": 600,
+  "url": "assets/img/broccoli_idle.webp?v=1795918149",
+  "w": 507
+ },
+ "broccoli_windup": {
+  "h": 585,
+  "url": "assets/img/broccoli_windup.webp?v=1795918150",
+  "w": 600
+ },
+ "bull_attack": {
+  "h": 422,
+  "url": "assets/img/bull_attack.webp?v=1795917857",
+  "w": 600
+ },
+ "bull_defeat": {
+  "h": 378,
+  "url": "assets/img/bull_defeat.webp?v=1795917861",
+  "w": 600
+ },
+ "bull_hurt": {
+  "h": 600,
+  "url": "assets/img/bull_hurt.webp?v=1795917859",
+  "w": 596
+ },
+ "bull_idle": {
+  "h": 506,
+  "url": "assets/img/bull_idle.webp?v=1795917854",
+  "w": 600
+ },
+ "bull_windup": {
+  "h": 600,
+  "url": "assets/img/bull_windup.webp?v=1795917855",
+  "w": 573
+ },
+ "bulldog_attack": {
+  "h": 417,
+  "url": "assets/img/bulldog_attack.webp?v=1795918312",
+  "w": 600
+ },
+ "bulldog_defeat": {
+  "h": 309,
+  "url": "assets/img/bulldog_defeat.webp?v=1795918315",
+  "w": 600
+ },
+ "bulldog_hurt": {
+  "h": 600,
+  "url": "assets/img/bulldog_hurt.webp?v=1795918313",
+  "w": 577
+ },
+ "bulldog_idle": {
+  "h": 565,
+  "url": "assets/img/bulldog_idle.webp?v=1795918309",
+  "w": 600
+ },
+ "bulldog_windup": {
+  "h": 600,
+  "url": "assets/img/bulldog_windup.webp?v=1795918310",
+  "w": 569
+ },
+ "cactus_attack": {
+  "h": 600,
+  "url": "assets/img/cactus_attack.webp?v=1795918092",
+  "w": 555
+ },
+ "cactus_defeat": {
+  "h": 387,
+  "url": "assets/img/cactus_defeat.webp?v=1795918095",
+  "w": 600
+ },
+ "cactus_hurt": {
+  "h": 600,
+  "url": "assets/img/cactus_hurt.webp?v=1795918093",
+  "w": 542
+ },
+ "cactus_idle": {
+  "h": 600,
+  "url": "assets/img/cactus_idle.webp?v=1795918090",
+  "w": 529
+ },
+ "cactus_windup": {
+  "h": 600,
+  "url": "assets/img/cactus_windup.webp?v=1795918091",
+  "w": 529
+ },
+ "camel_attack": {
+  "h": 417,
+  "url": "assets/img/camel_attack.webp?v=1795918228",
+  "w": 600
+ },
+ "camel_defeat": {
+  "h": 406,
+  "url": "assets/img/camel_defeat.webp?v=1795918232",
+  "w": 600
+ },
+ "camel_hurt": {
+  "h": 536,
+  "url": "assets/img/camel_hurt.webp?v=1795918229",
+  "w": 600
+ },
+ "camel_idle": {
+  "h": 600,
+  "url": "assets/img/camel_idle.webp?v=1795918225",
+  "w": 599
+ },
+ "camel_windup": {
+  "h": 600,
+  "url": "assets/img/camel_windup.webp?v=1795918226",
+  "w": 503
+ },
+ "candle_attack": {
+  "h": 391,
+  "url": "assets/img/candle_attack.webp?v=1795917748",
+  "w": 600
+ },
+ "candle_defeat": {
+  "h": 373,
+  "url": "assets/img/candle_defeat.webp?v=1795917751",
+  "w": 600
+ },
+ "candle_hurt": {
+  "h": 597,
+  "url": "assets/img/candle_hurt.webp?v=1795917749",
+  "w": 600
+ },
+ "candle_idle": {
+  "h": 600,
+  "url": "assets/img/candle_idle.webp?v=1795917745",
+  "w": 538
+ },
+ "candle_windup": {
+  "h": 561,
+  "url": "assets/img/candle_windup.webp?v=1795917746",
+  "w": 600
+ },
+ "caterpillar_attack": {
+  "h": 361,
+  "url": "assets/img/caterpillar_attack.webp?v=1795918065",
+  "w": 600
+ },
+ "caterpillar_defeat": {
+  "h": 188,
+  "url": "assets/img/caterpillar_defeat.webp?v=1795918068",
+  "w": 600
+ },
+ "caterpillar_hurt": {
+  "h": 469,
+  "url": "assets/img/caterpillar_hurt.webp?v=1795918066",
+  "w": 600
+ },
+ "caterpillar_idle": {
+  "h": 427,
+  "url": "assets/img/caterpillar_idle.webp?v=1795918062",
+  "w": 600
+ },
+ "caterpillar_windup": {
+  "h": 574,
+  "url": "assets/img/caterpillar_windup.webp?v=1795918064",
+  "w": 600
+ },
+ "chameleon_attack": {
+  "h": 410,
+  "url": "assets/img/chameleon_attack.webp?v=1795918112",
+  "w": 600
+ },
+ "chameleon_defeat": {
+  "h": 317,
+  "url": "assets/img/chameleon_defeat.webp?v=1795918114",
+  "w": 600
+ },
+ "chameleon_hurt": {
+  "h": 532,
+  "url": "assets/img/chameleon_hurt.webp?v=1795918113",
+  "w": 600
+ },
+ "chameleon_idle": {
+  "h": 541,
+  "url": "assets/img/chameleon_idle.webp?v=1795918108",
+  "w": 600
+ },
+ "chameleon_windup": {
+  "h": 535,
+  "url": "assets/img/chameleon_windup.webp?v=1795918109",
+  "w": 600
+ },
+ "chili_attack": {
+  "h": 436,
+  "url": "assets/img/chili_attack.webp?v=1795904469",
+  "w": 591
+ },
+ "chili_defeat": {
+  "h": 347,
+  "url": "assets/img/chili_defeat.webp?v=1795904472",
+  "w": 600
+ },
+ "chili_hurt": {
+  "h": 597,
+  "url": "assets/img/chili_hurt.webp?v=1795904471",
+  "w": 600
+ },
+ "chili_idle": {
+  "h": 600,
+  "url": "assets/img/chili_idle.webp?v=1795902825",
+  "w": 525
+ },
+ "chili_windup": {
+  "h": 529,
+  "url": "assets/img/chili_windup.webp?v=1795904468",
+  "w": 600
+ },
+ "clam_attack": {
+  "h": 456,
+  "url": "assets/img/clam_attack.webp?v=1795918001",
+  "w": 600
+ },
+ "clam_defeat": {
+  "h": 388,
+  "url": "assets/img/clam_defeat.webp?v=1795918006",
+  "w": 600
+ },
+ "clam_hurt": {
+  "h": 534,
+  "url": "assets/img/clam_hurt.webp?v=1795918003",
+  "w": 600
+ },
+ "clam_idle": {
+  "h": 518,
+  "url": "assets/img/clam_idle.webp?v=1795917997",
+  "w": 600
+ },
+ "clam_windup": {
+  "h": 510,
+  "url": "assets/img/clam_windup.webp?v=1795917999",
+  "w": 600
+ },
+ "claypot_attack": {
+  "h": 474,
+  "url": "assets/img/claypot_attack.webp?v=1795918261",
+  "w": 600
+ },
+ "claypot_defeat": {
+  "h": 409,
+  "url": "assets/img/claypot_defeat.webp?v=1795918264",
+  "w": 600
+ },
+ "claypot_hurt": {
+  "h": 600,
+  "url": "assets/img/claypot_hurt.webp?v=1795918262",
+  "w": 553
+ },
+ "claypot_idle": {
+  "h": 587,
+  "url": "assets/img/claypot_idle.webp?v=1795918259",
+  "w": 600
+ },
+ "claypot_windup": {
+  "h": 535,
+  "url": "assets/img/claypot_windup.webp?v=1795918260",
+  "w": 600
+ },
+ "cloud_attack": {
+  "h": 501,
+  "url": "assets/img/cloud_attack.webp?v=1795917956",
+  "w": 600
+ },
+ "cloud_defeat": {
+  "h": 363,
+  "url": "assets/img/cloud_defeat.webp?v=1795917959",
+  "w": 600
+ },
+ "cloud_hurt": {
+  "h": 600,
+  "url": "assets/img/cloud_hurt.webp?v=1795917958",
+  "w": 596
+ },
+ "cloud_idle": {
+  "h": 570,
+  "url": "assets/img/cloud_idle.webp?v=1795917954",
+  "w": 600
+ },
+ "cloud_windup": {
+  "h": 600,
+  "url": "assets/img/cloud_windup.webp?v=1795917955",
+  "w": 597
+ },
+ "crab_attack": {
+  "h": 445,
+  "url": "assets/img/crab_attack.webp?v=1795904499",
+  "w": 600
+ },
+ "crab_defeat": {
+  "h": 407,
+  "url": "assets/img/crab_defeat.webp?v=1795904502",
+  "w": 600
+ },
+ "crab_hurt": {
+  "h": 523,
+  "url": "assets/img/crab_hurt.webp?v=1795904500",
+  "w": 600
+ },
+ "crab_idle": {
+  "h": 487,
+  "url": "assets/img/crab_idle.webp?v=1795903184",
+  "w": 600
+ },
+ "crab_windup": {
+  "h": 515,
+  "url": "assets/img/crab_windup.webp?v=1795904498",
+  "w": 600
+ },
+ "dandelion_attack": {
+  "h": 535,
+  "url": "assets/img/dandelion_attack.webp?v=1795918156",
+  "w": 600
+ },
+ "dandelion_defeat": {
+  "h": 502,
+  "url": "assets/img/dandelion_defeat.webp?v=1795918159",
+  "w": 600
+ },
+ "dandelion_hurt": {
+  "h": 600,
+  "url": "assets/img/dandelion_hurt.webp?v=1795918157",
+  "w": 599
+ },
+ "dandelion_idle": {
+  "h": 600,
+  "url": "assets/img/dandelion_idle.webp?v=1795918154",
+  "w": 541
+ },
+ "dandelion_windup": {
+  "h": 600,
+  "url": "assets/img/dandelion_windup.webp?v=1795918155",
+  "w": 592
+ },
+ "djinn_attack": {
+  "h": 473,
+  "url": "assets/img/djinn_attack.webp?v=1795918292",
+  "w": 600
+ },
+ "djinn_defeat": {
+  "h": 307,
+  "url": "assets/img/djinn_defeat.webp?v=1795918295",
+  "w": 600
+ },
+ "djinn_hurt": {
+  "h": 600,
+  "url": "assets/img/djinn_hurt.webp?v=1795918293",
+  "w": 528
+ },
+ "djinn_idle": {
+  "h": 600,
+  "url": "assets/img/djinn_idle.webp?v=1795918290",
+  "w": 453
+ },
+ "djinn_windup": {
+  "h": 600,
+  "url": "assets/img/djinn_windup.webp?v=1795918291",
+  "w": 571
+ },
+ "duck_attack": {
+  "h": 507,
+  "url": "assets/img/duck_attack.webp?v=1795917970",
+  "w": 600
+ },
+ "duck_defeat": {
+  "h": 384,
+  "url": "assets/img/duck_defeat.webp?v=1795917973",
+  "w": 600
+ },
+ "duck_hurt": {
+  "h": 577,
+  "url": "assets/img/duck_hurt.webp?v=1795917971",
+  "w": 600
+ },
+ "duck_idle": {
+  "h": 600,
+  "url": "assets/img/duck_idle.webp?v=1795917967",
+  "w": 514
+ },
+ "duck_windup": {
+  "h": 600,
+  "url": "assets/img/duck_windup.webp?v=1795917969",
+  "w": 589
+ },
+ "flytrap_attack": {
+  "h": 454,
+  "url": "assets/img/flytrap_attack.webp?v=1795918036",
+  "w": 600
+ },
+ "flytrap_defeat": {
+  "h": 314,
+  "url": "assets/img/flytrap_defeat.webp?v=1795918039",
+  "w": 600
+ },
+ "flytrap_hurt": {
+  "h": 600,
+  "url": "assets/img/flytrap_hurt.webp?v=1795918037",
+  "w": 552
+ },
+ "flytrap_idle": {
+  "h": 600,
+  "url": "assets/img/flytrap_idle.webp?v=1795918033",
+  "w": 480
+ },
+ "flytrap_windup": {
+  "h": 600,
+  "url": "assets/img/flytrap_windup.webp?v=1795918035",
+  "w": 575
+ },
+ "fx_big_burst": {
+  "blend": "add",
+  "h": 404,
+  "url": "assets/img/fx_big_burst.webp?v=1795846311",
+  "w": 640
+ },
+ "fx_boulder": {
+  "h": 614,
+  "url": "assets/img/fx_boulder.webp?v=1795846313",
+  "w": 640
+ },
+ "fx_dust_burst": {
+  "h": 630,
+  "url": "assets/img/fx_dust_burst.webp?v=1795846316",
+  "w": 640
+ },
+ "fx_fire_burst": {
+  "blend": "add",
+  "h": 614,
+  "url": "assets/img/fx_fire_burst.webp?v=1795846316",
+  "w": 640
+ },
+ "fx_fireball": {
+  "blend": "add",
+  "h": 388,
+  "url": "assets/img/fx_fireball.webp?v=1795846316",
+  "w": 640
+ },
+ "fx_fireball_big": {
+  "blend": "add",
+  "h": 379,
+  "url": "assets/img/fx_fireball_big.webp?v=1795846316",
+  "w": 640
+ },
+ "fx_giant_plant": {
+  "h": 640,
+  "url": "assets/img/fx_giant_plant.webp?v=1795846320",
+  "w": 419
+ },
+ "fx_hit_star": {
+  "blend": "add",
+  "h": 640,
+  "url": "assets/img/fx_hit_star.webp?v=1795846320",
+  "w": 626
+ },
+ "fx_lava_blob": {
+  "h": 640,
+  "url": "assets/img/fx_lava_blob.webp?v=1795846323",
+  "w": 628
+ },
+ "fx_leaf_blade": {
+  "h": 502,
+  "url": "assets/img/fx_leaf_blade.webp?v=1795846326",
+  "w": 640
+ },
+ "fx_leaf_burst": {
+  "h": 640,
+  "url": "assets/img/fx_leaf_burst.webp?v=1795846329",
+  "w": 639
+ },
+ "fx_meteor_rock": {
+  "h": 631,
+  "url": "assets/img/fx_meteor_rock.webp?v=1795846332",
+  "w": 640
+ },
+ "fx_meteor_trail": {
+  "h": 640,
+  "url": "assets/img/fx_meteor_trail.webp?v=1795846334",
+  "w": 434
+ },
+ "fx_rock_spikes": {
+  "h": 381,
+  "url": "assets/img/fx_rock_spikes.webp?v=1795846338",
+  "w": 640
+ },
+ "fx_splash": {
+  "h": 563,
+  "url": "assets/img/fx_splash.webp?v=1795846339",
+  "w": 640
+ },
+ "fx_stone": {
+  "h": 403,
+  "url": "assets/img/fx_stone.webp?v=1795846343",
+  "w": 640
+ },
+ "fx_vine_whip": {
+  "h": 378,
+  "url": "assets/img/fx_vine_whip.webp?v=1795846346",
+  "w": 640
+ },
+ "fx_water_bullet": {
+  "h": 268,
+  "url": "assets/img/fx_water_bullet.webp?v=1795846349",
+  "w": 640
+ },
+ "fx_water_jet": {
+  "h": 273,
+  "url": "assets/img/fx_water_jet.webp?v=1795846351",
+  "w": 640
+ },
+ "fx_wave": {
+  "h": 411,
+  "url": "assets/img/fx_wave.webp?v=1795846353",
+  "w": 640
+ },
+ "gargoyle_attack": {
+  "h": 432,
+  "url": "assets/img/gargoyle_attack.webp?v=1795918208",
+  "w": 600
+ },
+ "gargoyle_defeat": {
+  "h": 324,
+  "url": "assets/img/gargoyle_defeat.webp?v=1795918211",
+  "w": 600
+ },
+ "gargoyle_hurt": {
+  "h": 566,
+  "url": "assets/img/gargoyle_hurt.webp?v=1795918209",
+  "w": 600
+ },
+ "gargoyle_idle": {
+  "h": 577,
+  "url": "assets/img/gargoyle_idle.webp?v=1795918204",
+  "w": 600
+ },
+ "gargoyle_windup": {
+  "h": 534,
+  "url": "assets/img/gargoyle_windup.webp?v=1795918206",
+  "w": 600
+ },
+ "geode_attack": {
+  "h": 493,
+  "url": "assets/img/geode_attack.webp?v=1795918287",
+  "w": 600
+ },
+ "geode_defeat": {
+  "h": 468,
+  "url": "assets/img/geode_defeat.webp?v=1795918289",
+  "w": 600
+ },
+ "geode_hurt": {
+  "h": 588,
+  "url": "assets/img/geode_hurt.webp?v=1795918288",
+  "w": 600
+ },
+ "geode_idle": {
+  "h": 548,
+  "url": "assets/img/geode_idle.webp?v=1795918285",
+  "w": 600
+ },
+ "geode_windup": {
+  "h": 523,
+  "url": "assets/img/geode_windup.webp?v=1795918286",
+  "w": 600
+ },
+ "goat_attack": {
+  "h": 475,
+  "url": "assets/img/goat_attack.webp?v=1795918318",
+  "w": 600
+ },
+ "goat_defeat": {
+  "h": 366,
+  "url": "assets/img/goat_defeat.webp?v=1795918321",
+  "w": 600
+ },
+ "goat_hurt": {
+  "h": 580,
+  "url": "assets/img/goat_hurt.webp?v=1795918319",
+  "w": 600
+ },
+ "goat_idle": {
+  "h": 600,
+  "url": "assets/img/goat_idle.webp?v=1795918316",
+  "w": 597
+ },
+ "goat_windup": {
+  "h": 586,
+  "url": "assets/img/goat_windup.webp?v=1795918317",
+  "w": 600
+ },
+ "gopher_attack": {
+  "h": 474,
+  "url": "assets/img/gopher_attack.webp?v=1795918235",
+  "w": 600
+ },
+ "gopher_defeat": {
+  "h": 433,
+  "url": "assets/img/gopher_defeat.webp?v=1795918238",
+  "w": 600
+ },
+ "gopher_hurt": {
+  "h": 600,
+  "url": "assets/img/gopher_hurt.webp?v=1795918236",
+  "w": 531
+ },
+ "gopher_idle": {
+  "h": 600,
+  "url": "assets/img/gopher_idle.webp?v=1795918233",
+  "w": 555
+ },
+ "gopher_windup": {
+  "h": 543,
+  "url": "assets/img/gopher_windup.webp?v=1795918234",
+  "w": 600
+ },
+ "gorilla_attack": {
+  "h": 422,
+  "url": "assets/img/gorilla_attack.webp?v=1795917824",
+  "w": 600
+ },
+ "gorilla_defeat": {
+  "h": 345,
+  "url": "assets/img/gorilla_defeat.webp?v=1795917827",
+  "w": 600
+ },
+ "gorilla_hurt": {
+  "h": 585,
+  "url": "assets/img/gorilla_hurt.webp?v=1795917825",
+  "w": 600
+ },
+ "gorilla_idle": {
+  "h": 568,
+  "url": "assets/img/gorilla_idle.webp?v=1795917820",
+  "w": 600
+ },
+ "gorilla_windup": {
+  "h": 581,
+  "url": "assets/img/gorilla_windup.webp?v=1795917822",
+  "w": 600
+ },
+ "grasshopper_attack": {
+  "h": 486,
+  "url": "assets/img/grasshopper_attack.webp?v=1795918170",
+  "w": 600
+ },
+ "grasshopper_defeat": {
+  "h": 277,
+  "url": "assets/img/grasshopper_defeat.webp?v=1795918172",
+  "w": 600
+ },
+ "grasshopper_hurt": {
+  "h": 600,
+  "url": "assets/img/grasshopper_hurt.webp?v=1795918171",
+  "w": 479
+ },
+ "grasshopper_idle": {
+  "h": 600,
+  "url": "assets/img/grasshopper_idle.webp?v=1795918167",
+  "w": 513
+ },
+ "grasshopper_windup": {
+  "h": 590,
+  "url": "assets/img/grasshopper_windup.webp?v=1795918168",
+  "w": 600
+ },
+ "hedgehog_attack": {
+  "h": 479,
+  "url": "assets/img/hedgehog_attack.webp?v=1795917836",
+  "w": 600
+ },
+ "hedgehog_defeat": {
+  "h": 410,
+  "url": "assets/img/hedgehog_defeat.webp?v=1795917839",
+  "w": 600
+ },
+ "hedgehog_hurt": {
+  "h": 544,
+  "url": "assets/img/hedgehog_hurt.webp?v=1795917837",
+  "w": 600
+ },
+ "hedgehog_idle": {
+  "h": 600,
+  "url": "assets/img/hedgehog_idle.webp?v=1795917834",
+  "w": 529
+ },
+ "hedgehog_windup": {
+  "h": 547,
+  "url": "assets/img/hedgehog_windup.webp?v=1795917835",
+  "w": 600
+ },
+ "hippo_attack": {
+  "h": 422,
+  "url": "assets/img/hippo_attack.webp?v=1795918299",
+  "w": 600
+ },
+ "hippo_defeat": {
+  "h": 357,
+  "url": "assets/img/hippo_defeat.webp?v=1795918302",
+  "w": 600
+ },
+ "hippo_hurt": {
+  "h": 600,
+  "url": "assets/img/hippo_hurt.webp?v=1795918300",
+  "w": 596
+ },
+ "hippo_idle": {
+  "h": 600,
+  "url": "assets/img/hippo_idle.webp?v=1795918296",
+  "w": 587
+ },
+ "hippo_windup": {
+  "h": 594,
+  "url": "assets/img/hippo_windup.webp?v=1795918297",
+  "w": 600
+ },
+ "hz_rock": {
+  "h": 600,
+  "url": "assets/img/hz_rock.webp?v=1795846354",
+  "w": 574
+ },
+ "hz_vines": {
+  "h": 600,
+  "url": "assets/img/hz_vines.webp?v=1795846356",
+  "w": 579
+ },
+ "idol_attack": {
+  "h": 502,
+  "url": "assets/img/idol_attack.webp?v=1795918305",
+  "w": 600
+ },
+ "idol_defeat": {
+  "h": 270,
+  "url": "assets/img/idol_defeat.webp?v=1795918308",
+  "w": 600
+ },
+ "idol_hurt": {
+  "h": 600,
+  "url": "assets/img/idol_hurt.webp?v=1795918306",
+  "w": 538
+ },
+ "idol_idle": {
+  "h": 600,
+  "url": "assets/img/idol_idle.webp?v=1795918303",
+  "w": 497
+ },
+ "idol_windup": {
+  "h": 571,
+  "url": "assets/img/idol_windup.webp?v=1795918304",
+  "w": 600
+ },
+ "imp_attack": {
+  "h": 378,
+  "url": "assets/img/imp_attack.webp?v=1795917755",
+  "w": 600
+ },
+ "imp_defeat": {
+  "h": 469,
+  "url": "assets/img/imp_defeat.webp?v=1795917758",
+  "w": 600
+ },
+ "imp_hurt": {
+  "h": 549,
+  "url": "assets/img/imp_hurt.webp?v=1795917757",
+  "w": 600
+ },
+ "imp_idle": {
+  "h": 525,
+  "url": "assets/img/imp_idle.webp?v=1795917752",
+  "w": 600
+ },
+ "imp_windup": {
+  "h": 580,
+  "url": "assets/img/imp_windup.webp?v=1795917753",
+  "w": 600
+ },
+ "jackal_attack": {
+  "h": 418,
+  "url": "assets/img/jackal_attack.webp?v=1795918255",
+  "w": 600
+ },
+ "jackal_defeat": {
+  "h": 388,
+  "url": "assets/img/jackal_defeat.webp?v=1795918258",
+  "w": 600
+ },
+ "jackal_hurt": {
+  "h": 600,
+  "url": "assets/img/jackal_hurt.webp?v=1795918256",
+  "w": 569
+ },
+ "jackal_idle": {
+  "h": 600,
+  "url": "assets/img/jackal_idle.webp?v=1795918252",
+  "w": 552
+ },
+ "jackal_windup": {
+  "h": 564,
+  "url": "assets/img/jackal_windup.webp?v=1795918253",
+  "w": 600
+ },
+ "jelly_attack": {
+  "h": 407,
+  "url": "assets/img/jelly_attack.webp?v=1795917894",
+  "w": 600
+ },
+ "jelly_defeat": {
+  "h": 283,
+  "url": "assets/img/jelly_defeat.webp?v=1795917896",
+  "w": 600
+ },
+ "jelly_hurt": {
+  "h": 584,
+  "url": "assets/img/jelly_hurt.webp?v=1795917895",
+  "w": 600
+ },
+ "jelly_idle": {
+  "h": 600,
+  "url": "assets/img/jelly_idle.webp?v=1795917890",
+  "w": 592
+ },
+ "jelly_windup": {
+  "h": 555,
+  "url": "assets/img/jelly_windup.webp?v=1795917892",
+  "w": 600
+ },
+ "koi_attack": {
+  "h": 403,
+  "url": "assets/img/koi_attack.webp?v=1795918010",
+  "w": 600
+ },
+ "koi_defeat": {
+  "h": 267,
+  "url": "assets/img/koi_defeat.webp?v=1795918013",
+  "w": 600
+ },
+ "koi_hurt": {
+  "h": 600,
+  "url": "assets/img/koi_hurt.webp?v=1795918011",
+  "w": 483
+ },
+ "koi_idle": {
+  "h": 600,
+  "url": "assets/img/koi_idle.webp?v=1795918007",
+  "w": 452
+ },
+ "koi_windup": {
+  "h": 600,
+  "url": "assets/img/koi_windup.webp?v=1795918008",
+  "w": 476
+ },
+ "ladybug_attack": {
+  "h": 485,
+  "url": "assets/img/ladybug_attack.webp?v=1795918131",
+  "w": 600
+ },
+ "ladybug_defeat": {
+  "h": 397,
+  "url": "assets/img/ladybug_defeat.webp?v=1795918134",
+  "w": 600
+ },
+ "ladybug_hurt": {
+  "h": 571,
+  "url": "assets/img/ladybug_hurt.webp?v=1795918132",
+  "w": 600
+ },
+ "ladybug_idle": {
+  "h": 600,
+  "url": "assets/img/ladybug_idle.webp?v=1795918129",
+  "w": 583
+ },
+ "ladybug_windup": {
+  "h": 600,
+  "url": "assets/img/ladybug_windup.webp?v=1795918130",
+  "w": 507
+ },
+ "lantern_attack": {
+  "h": 460,
+  "url": "assets/img/lantern_attack.webp?v=1795917801",
+  "w": 600
+ },
+ "lantern_defeat": {
+  "h": 335,
+  "url": "assets/img/lantern_defeat.webp?v=1795917804",
+  "w": 600
+ },
+ "lantern_hurt": {
+  "h": 600,
+  "url": "assets/img/lantern_hurt.webp?v=1795917802",
+  "w": 597
+ },
+ "lantern_idle": {
+  "h": 600,
+  "url": "assets/img/lantern_idle.webp?v=1795917799",
+  "w": 559
+ },
+ "lantern_windup": {
+  "h": 599,
+  "url": "assets/img/lantern_windup.webp?v=1795917800",
+  "w": 600
+ },
+ "lizard_attack": {
+  "h": 419,
+  "url": "assets/img/lizard_attack.webp?v=1795918268",
+  "w": 600
+ },
+ "lizard_defeat": {
+  "h": 356,
+  "url": "assets/img/lizard_defeat.webp?v=1795918271",
+  "w": 600
+ },
+ "lizard_hurt": {
+  "h": 547,
+  "url": "assets/img/lizard_hurt.webp?v=1795918269",
+  "w": 600
+ },
+ "lizard_idle": {
+  "h": 481,
+  "url": "assets/img/lizard_idle.webp?v=1795918265",
+  "w": 600
+ },
+ "lizard_windup": {
+  "h": 585,
+  "url": "assets/img/lizard_windup.webp?v=1795918266",
+  "w": 600
+ },
+ "lumi_attack": {
+  "h": 366,
+  "url": "assets/img/lumi_attack.webp?v=1795846359",
+  "w": 560
+ },
+ "lumi_cast": {
+  "h": 526,
+  "url": "assets/img/lumi_cast.webp?v=1795846360",
+  "w": 560
+ },
+ "lumi_defeat": {
+  "h": 393,
+  "url": "assets/img/lumi_defeat.webp?v=1795846363",
+  "w": 560
+ },
+ "lumi_hurt": {
+  "h": 449,
+  "url": "assets/img/lumi_hurt.webp?v=1795846366",
+  "w": 560
+ },
+ "lumi_idle": {
+  "h": 530,
+  "url": "assets/img/lumi_idle.webp?v=1795846368",
+  "w": 560
+ },
+ "lumi_victory": {
+  "h": 547,
+  "url": "assets/img/lumi_victory.webp?v=1795846369",
+  "w": 560
+ },
+ "magmagolem_attack": {
+  "h": 402,
+  "url": "assets/img/magmagolem_attack.webp?v=1795917762",
+  "w": 600
+ },
+ "magmagolem_defeat": {
+  "h": 419,
+  "url": "assets/img/magmagolem_defeat.webp?v=1795917765",
+  "w": 600
+ },
+ "magmagolem_hurt": {
+  "h": 576,
+  "url": "assets/img/magmagolem_hurt.webp?v=1795917763",
+  "w": 600
+ },
+ "magmagolem_idle": {
+  "h": 524,
+  "url": "assets/img/magmagolem_idle.webp?v=1795917759",
+  "w": 600
+ },
+ "magmagolem_windup": {
+  "h": 549,
+  "url": "assets/img/magmagolem_windup.webp?v=1795917760",
+  "w": 600
+ },
+ "manta_attack": {
+  "h": 374,
+  "url": "assets/img/manta_attack.webp?v=1795917964",
+  "w": 600
+ },
+ "manta_defeat": {
+  "h": 255,
+  "url": "assets/img/manta_defeat.webp?v=1795917966",
+  "w": 600
+ },
+ "manta_hurt": {
+  "h": 480,
+  "url": "assets/img/manta_hurt.webp?v=1795917965",
+  "w": 600
+ },
+ "manta_idle": {
+  "h": 487,
+  "url": "assets/img/manta_idle.webp?v=1795917960",
+  "w": 600
+ },
+ "manta_windup": {
+  "h": 520,
+  "url": "assets/img/manta_windup.webp?v=1795917962",
+  "w": 600
+ },
+ "mantis_attack": {
+  "h": 425,
+  "url": "assets/img/mantis_attack.webp?v=1795918073",
+  "w": 600
+ },
+ "mantis_defeat": {
+  "h": 317,
+  "url": "assets/img/mantis_defeat.webp?v=1795918077",
+  "w": 600
+ },
+ "mantis_hurt": {
+  "h": 581,
+  "url": "assets/img/mantis_hurt.webp?v=1795918075",
+  "w": 600
+ },
+ "mantis_idle": {
+  "h": 600,
+  "url": "assets/img/mantis_idle.webp?v=1795918069",
+  "w": 587
+ },
+ "mantis_windup": {
+  "h": 575,
+  "url": "assets/img/mantis_windup.webp?v=1795918071",
+  "w": 600
+ },
+ "match_attack": {
+  "h": 471,
+  "url": "assets/img/match_attack.webp?v=1795917872",
+  "w": 600
+ },
+ "match_defeat": {
+  "h": 372,
+  "url": "assets/img/match_defeat.webp?v=1795917875",
+  "w": 600
+ },
+ "match_hurt": {
+  "h": 600,
+  "url": "assets/img/match_hurt.webp?v=1795917873",
+  "w": 560
+ },
+ "match_idle": {
+  "h": 600,
+  "url": "assets/img/match_idle.webp?v=1795917870",
+  "w": 413
+ },
+ "match_windup": {
+  "h": 600,
+  "url": "assets/img/match_windup.webp?v=1795917871",
+  "w": 543
+ },
+ "meerkat_attack": {
+  "h": 504,
+  "url": "assets/img/meerkat_attack.webp?v=1795918275",
+  "w": 600
+ },
+ "meerkat_defeat": {
+  "h": 356,
+  "url": "assets/img/meerkat_defeat.webp?v=1795918277",
+  "w": 600
+ },
+ "meerkat_hurt": {
+  "h": 600,
+  "url": "assets/img/meerkat_hurt.webp?v=1795918276",
+  "w": 496
+ },
+ "meerkat_idle": {
+  "h": 600,
+  "url": "assets/img/meerkat_idle.webp?v=1795918272",
+  "w": 489
+ },
+ "meerkat_windup": {
+  "h": 573,
+  "url": "assets/img/meerkat_windup.webp?v=1795918274",
+  "w": 600
+ },
+ "mole_attack": {
+  "h": 436,
+  "url": "assets/img/mole_attack.webp?v=1795904506",
+  "w": 600
+ },
+ "mole_defeat": {
+  "h": 331,
+  "url": "assets/img/mole_defeat.webp?v=1795904508",
+  "w": 600
+ },
+ "mole_hurt": {
+  "h": 562,
+  "url": "assets/img/mole_hurt.webp?v=1795904507",
+  "w": 600
+ },
+ "mole_idle": {
+  "h": 600,
+  "url": "assets/img/mole_idle.webp?v=1795903185",
+  "w": 593
+ },
+ "mole_windup": {
+  "h": 537,
+  "url": "assets/img/mole_windup.webp?v=1795904503",
+  "w": 600
+ },
+ "monkey_attack": {
+  "h": 447,
+  "url": "assets/img/monkey_attack.webp?v=1795917864",
+  "w": 600
+ },
+ "monkey_defeat": {
+  "h": 371,
+  "url": "assets/img/monkey_defeat.webp?v=1795917867",
+  "w": 600
+ },
+ "monkey_hurt": {
+  "h": 553,
+  "url": "assets/img/monkey_hurt.webp?v=1795917865",
+  "w": 600
+ },
+ "monkey_idle": {
+  "h": 525,
+  "url": "assets/img/monkey_idle.webp?v=1795917862",
+  "w": 600
+ },
+ "monkey_windup": {
+  "h": 573,
+  "url": "assets/img/monkey_windup.webp?v=1795917863",
+  "w": 600
+ },
+ "mummymouse_attack": {
+  "h": 448,
+  "url": "assets/img/mummymouse_attack.webp?v=1795918220",
+  "w": 600
+ },
+ "mummymouse_defeat": {
+  "h": 325,
+  "url": "assets/img/mummymouse_defeat.webp?v=1795918223",
+  "w": 600
+ },
+ "mummymouse_hurt": {
+  "h": 573,
+  "url": "assets/img/mummymouse_hurt.webp?v=1795918222",
+  "w": 600
+ },
+ "mummymouse_idle": {
+  "h": 592,
+  "url": "assets/img/mummymouse_idle.webp?v=1795918218",
+  "w": 600
+ },
+ "mummymouse_windup": {
+  "h": 563,
+  "url": "assets/img/mummymouse_windup.webp?v=1795918219",
+  "w": 600
+ },
+ "narwhal_attack": {
+  "h": 329,
+  "url": "assets/img/narwhal_attack.webp?v=1795917907",
+  "w": 600
+ },
+ "narwhal_defeat": {
+  "h": 244,
+  "url": "assets/img/narwhal_defeat.webp?v=1795917910",
+  "w": 600
+ },
+ "narwhal_hurt": {
+  "h": 480,
+  "url": "assets/img/narwhal_hurt.webp?v=1795917908",
+  "w": 600
+ },
+ "narwhal_idle": {
+  "h": 458,
+  "url": "assets/img/narwhal_idle.webp?v=1795917904",
+  "w": 600
+ },
+ "narwhal_windup": {
+  "h": 481,
+  "url": "assets/img/narwhal_windup.webp?v=1795917905",
+  "w": 600
+ },
+ "octo_attack": {
+  "h": 464,
+  "url": "assets/img/octo_attack.webp?v=1795904481",
+  "w": 600
+ },
+ "octo_defeat": {
+  "h": 347,
+  "url": "assets/img/octo_defeat.webp?v=1795904484",
+  "w": 600
+ },
+ "octo_hurt": {
+  "h": 530,
+  "url": "assets/img/octo_hurt.webp?v=1795904482",
+  "w": 600
+ },
+ "octo_idle": {
+  "h": 575,
+  "url": "assets/img/octo_idle.webp?v=1795902828",
+  "w": 600
+ },
+ "octo_windup": {
+  "h": 540,
+  "url": "assets/img/octo_windup.webp?v=1795904480",
+  "w": 600
+ },
+ "otter_attack": {
+  "h": 383,
+  "url": "assets/img/otter_attack.webp?v=1795917944",
+  "w": 600
+ },
+ "otter_defeat": {
+  "h": 394,
+  "url": "assets/img/otter_defeat.webp?v=1795917947",
+  "w": 600
+ },
+ "otter_hurt": {
+  "h": 519,
+  "url": "assets/img/otter_hurt.webp?v=1795917945",
+  "w": 600
+ },
+ "otter_idle": {
+  "h": 546,
+  "url": "assets/img/otter_idle.webp?v=1795917940",
+  "w": 600
+ },
+ "otter_windup": {
+  "h": 506,
+  "url": "assets/img/otter_windup.webp?v=1795917941",
+  "w": 600
+ },
+ "owl_attack": {
+  "h": 419,
+  "url": "assets/img/owl_attack.webp?v=1795917816",
+  "w": 600
+ },
+ "owl_defeat": {
+  "h": 313,
+  "url": "assets/img/owl_defeat.webp?v=1795917819",
+  "w": 600
+ },
+ "owl_hurt": {
+  "h": 570,
+  "url": "assets/img/owl_hurt.webp?v=1795917818",
+  "w": 600
+ },
+ "owl_idle": {
+  "h": 600,
+  "url": "assets/img/owl_idle.webp?v=1795917813",
+  "w": 597
+ },
+ "owl_windup": {
+  "h": 532,
+  "url": "assets/img/owl_windup.webp?v=1795917814",
+  "w": 600
+ },
+ "panda_attack": {
+  "h": 428,
+  "url": "assets/img/panda_attack.webp?v=1795918057",
+  "w": 600
+ },
+ "panda_defeat": {
+  "h": 347,
+  "url": "assets/img/panda_defeat.webp?v=1795918060",
+  "w": 600
+ },
+ "panda_hurt": {
+  "h": 600,
+  "url": "assets/img/panda_hurt.webp?v=1795918059",
+  "w": 597
+ },
+ "panda_idle": {
+  "h": 600,
+  "url": "assets/img/panda_idle.webp?v=1795918054",
+  "w": 577
+ },
+ "panda_windup": {
+  "h": 600,
+  "url": "assets/img/panda_windup.webp?v=1795918055",
+  "w": 600
+ },
+ "pangolin_attack": {
+  "h": 411,
+  "url": "assets/img/pangolin_attack.webp?v=1795918194",
+  "w": 600
+ },
+ "pangolin_defeat": {
+  "h": 265,
+  "url": "assets/img/pangolin_defeat.webp?v=1795918197",
+  "w": 600
+ },
+ "pangolin_hurt": {
+  "h": 519,
+  "url": "assets/img/pangolin_hurt.webp?v=1795918195",
+  "w": 600
+ },
+ "pangolin_idle": {
+  "h": 569,
+  "url": "assets/img/pangolin_idle.webp?v=1795918191",
+  "w": 600
+ },
+ "pangolin_windup": {
+  "h": 540,
+  "url": "assets/img/pangolin_windup.webp?v=1795918192",
+  "w": 600
+ },
+ "penguin_attack": {
+  "h": 448,
+  "url": "assets/img/penguin_attack.webp?v=1795904486",
+  "w": 600
+ },
+ "penguin_defeat": {
+  "h": 361,
+  "url": "assets/img/penguin_defeat.webp?v=1795904489",
+  "w": 600
+ },
+ "penguin_hurt": {
+  "h": 564,
+  "url": "assets/img/penguin_hurt.webp?v=1795904487",
+  "w": 600
+ },
+ "penguin_idle": {
+  "h": 600,
+  "url": "assets/img/penguin_idle.webp?v=1795903181",
+  "w": 541
+ },
+ "penguin_windup": {
+  "h": 557,
+  "url": "assets/img/penguin_windup.webp?v=1795904485",
+  "w": 600
+ },
+ "pinecone_attack": {
+  "h": 423,
+  "url": "assets/img/pinecone_attack.webp?v=1795918050",
+  "w": 600
+ },
+ "pinecone_defeat": {
+  "h": 327,
+  "url": "assets/img/pinecone_defeat.webp?v=1795918053",
+  "w": 600
+ },
+ "pinecone_hurt": {
+  "h": 526,
+  "url": "assets/img/pinecone_hurt.webp?v=1795918051",
+  "w": 600
+ },
+ "pinecone_idle": {
+  "h": 569,
+  "url": "assets/img/pinecone_idle.webp?v=1795918047",
+  "w": 600
+ },
+ "pinecone_windup": {
+  "h": 581,
+  "url": "assets/img/pinecone_windup.webp?v=1795918048",
+  "w": 600
+ },
+ "polarbear_attack": {
+  "h": 428,
+  "url": "assets/img/polarbear_attack.webp?v=1795917985",
+  "w": 600
+ },
+ "polarbear_defeat": {
+  "h": 320,
+  "url": "assets/img/polarbear_defeat.webp?v=1795917987",
+  "w": 600
+ },
+ "polarbear_hurt": {
+  "h": 600,
+  "url": "assets/img/polarbear_hurt.webp?v=1795917986",
+  "w": 595
+ },
+ "polarbear_idle": {
+  "h": 600,
+  "url": "assets/img/polarbear_idle.webp?v=1795917981",
+  "w": 578
+ },
+ "polarbear_windup": {
+  "h": 549,
+  "url": "assets/img/polarbear_windup.webp?v=1795917982",
+  "w": 600
+ },
+ "puff_attack": {
+  "h": 457,
+  "url": "assets/img/puff_attack.webp?v=1795846371",
+  "w": 600
+ },
+ "puff_defeat": {
+  "h": 296,
+  "url": "assets/img/puff_defeat.webp?v=1795846373",
+  "w": 600
+ },
+ "puff_hurt": {
+  "h": 582,
+  "url": "assets/img/puff_hurt.webp?v=1795846375",
+  "w": 600
+ },
+ "puff_idle": {
+  "h": 594,
+  "url": "assets/img/puff_idle.webp?v=1795846377",
+  "w": 600
+ },
+ "puff_windup": {
+  "h": 543,
+  "url": "assets/img/puff_windup.webp?v=1795846378",
+  "w": 600
+ },
+ "puffin_attack": {
+  "h": 472,
+  "url": "assets/img/puffin_attack.webp?v=1795918029",
+  "w": 600
+ },
+ "puffin_defeat": {
+  "h": 331,
+  "url": "assets/img/puffin_defeat.webp?v=1795918032",
+  "w": 600
+ },
+ "puffin_hurt": {
+  "h": 600,
+  "url": "assets/img/puffin_hurt.webp?v=1795918030",
+  "w": 562
+ },
+ "puffin_idle": {
+  "h": 600,
+  "url": "assets/img/puffin_idle.webp?v=1795918027",
+  "w": 543
+ },
+ "puffin_windup": {
+  "h": 521,
+  "url": "assets/img/puffin_windup.webp?v=1795918028",
+  "w": 600
+ },
+ "pumpkin_attack": {
+  "h": 472,
+  "url": "assets/img/pumpkin_attack.webp?v=1795918080",
+  "w": 600
+ },
+ "pumpkin_defeat": {
+  "h": 433,
+  "url": "assets/img/pumpkin_defeat.webp?v=1795918083",
+  "w": 600
+ },
+ "pumpkin_hurt": {
+  "h": 600,
+  "url": "assets/img/pumpkin_hurt.webp?v=1795918081",
+  "w": 581
+ },
+ "pumpkin_idle": {
+  "h": 600,
+  "url": "assets/img/pumpkin_idle.webp?v=1795918078",
+  "w": 557
+ },
+ "pumpkin_windup": {
+  "h": 600,
+  "url": "assets/img/pumpkin_windup.webp?v=1795918079",
+  "w": 574
+ },
+ "pyrochick_attack": {
+  "h": 456,
+  "url": "assets/img/pyrochick_attack.webp?v=1795917740",
+  "w": 600
+ },
+ "pyrochick_defeat": {
+  "h": 369,
+  "url": "assets/img/pyrochick_defeat.webp?v=1795917744",
+  "w": 600
+ },
+ "pyrochick_hurt": {
+  "h": 558,
+  "url": "assets/img/pyrochick_hurt.webp?v=1795917742",
+  "w": 600
+ },
+ "pyrochick_idle": {
+  "h": 600,
+  "url": "assets/img/pyrochick_idle.webp?v=1795917738",
+  "w": 561
+ },
+ "pyrochick_windup": {
+  "h": 585,
+  "url": "assets/img/pyrochick_windup.webp?v=1795917739",
+  "w": 600
+ },
+ "rainfrog_attack": {
+  "h": 460,
+  "url": "assets/img/rainfrog_attack.webp?v=1795917886",
+  "w": 600
+ },
+ "rainfrog_defeat": {
+  "h": 329,
+  "url": "assets/img/rainfrog_defeat.webp?v=1795917889",
+  "w": 600
+ },
+ "rainfrog_hurt": {
+  "h": 577,
+  "url": "assets/img/rainfrog_hurt.webp?v=1795917887",
+  "w": 600
+ },
+ "rainfrog_idle": {
+  "h": 600,
+  "url": "assets/img/rainfrog_idle.webp?v=1795917884",
+  "w": 585
+ },
+ "rainfrog_windup": {
+  "h": 550,
+  "url": "assets/img/rainfrog_windup.webp?v=1795917885",
+  "w": 600
+ },
+ "ram_attack": {
+  "h": 408,
+  "url": "assets/img/ram_attack.webp?v=1795917782",
+  "w": 600
+ },
+ "ram_defeat": {
+  "h": 354,
+  "url": "assets/img/ram_defeat.webp?v=1795917785",
+  "w": 600
+ },
+ "ram_hurt": {
+  "h": 600,
+  "url": "assets/img/ram_hurt.webp?v=1795917783",
+  "w": 539
+ },
+ "ram_idle": {
+  "h": 576,
+  "url": "assets/img/ram_idle.webp?v=1795917779",
+  "w": 600
+ },
+ "ram_windup": {
+  "h": 600,
+  "url": "assets/img/ram_windup.webp?v=1795917780",
+  "w": 467
+ },
+ "rhino_attack": {
+  "h": 450,
+  "url": "assets/img/rhino_attack.webp?v=1795918187",
+  "w": 600
+ },
+ "rhino_defeat": {
+  "h": 444,
+  "url": "assets/img/rhino_defeat.webp?v=1795918189",
+  "w": 600
+ },
+ "rhino_hurt": {
+  "h": 600,
+  "url": "assets/img/rhino_hurt.webp?v=1795918189",
+  "w": 534
+ },
+ "rhino_idle": {
+  "h": 600,
+  "url": "assets/img/rhino_idle.webp?v=1795918185",
+  "w": 599
+ },
+ "rhino_windup": {
+  "h": 561,
+  "url": "assets/img/rhino_windup.webp?v=1795918187",
+  "w": 600
+ },
+ "rocketgoblin_attack": {
+  "h": 443,
+  "url": "assets/img/rocketgoblin_attack.webp?v=1795917794",
+  "w": 600
+ },
+ "rocketgoblin_defeat": {
+  "h": 378,
+  "url": "assets/img/rocketgoblin_defeat.webp?v=1795917798",
+  "w": 600
+ },
+ "rocketgoblin_hurt": {
+  "h": 589,
+  "url": "assets/img/rocketgoblin_hurt.webp?v=1795917796",
+  "w": 600
+ },
+ "rocketgoblin_idle": {
+  "h": 576,
+  "url": "assets/img/rocketgoblin_idle.webp?v=1795917792",
+  "w": 600
+ },
+ "rocketgoblin_windup": {
+  "h": 526,
+  "url": "assets/img/rocketgoblin_windup.webp?v=1795917793",
+  "w": 600
+ },
+ "rose_attack": {
+  "h": 530,
+  "url": "assets/img/rose_attack.webp?v=1795918118",
+  "w": 600
+ },
+ "rose_defeat": {
+  "h": 386,
+  "url": "assets/img/rose_defeat.webp?v=1795918122",
+  "w": 600
+ },
+ "rose_hurt": {
+  "h": 600,
+  "url": "assets/img/rose_hurt.webp?v=1795918120",
+  "w": 579
+ },
+ "rose_idle": {
+  "h": 600,
+  "url": "assets/img/rose_idle.webp?v=1795918116",
+  "w": 565
+ },
+ "rose_windup": {
+  "h": 597,
+  "url": "assets/img/rose_windup.webp?v=1795918117",
+  "w": 600
+ },
+ "salamander_attack": {
+  "h": 371,
+  "url": "assets/img/salamander_attack.webp?v=1795917727",
+  "w": 600
+ },
+ "salamander_defeat": {
+  "h": 346,
+  "url": "assets/img/salamander_defeat.webp?v=1795917729",
+  "w": 600
+ },
+ "salamander_hurt": {
+  "h": 488,
+  "url": "assets/img/salamander_hurt.webp?v=1795917728",
+  "w": 600
+ },
+ "salamander_idle": {
+  "h": 538,
+  "url": "assets/img/salamander_idle.webp?v=1795917724",
+  "w": 600
+ },
+ "salamander_windup": {
+  "h": 504,
+  "url": "assets/img/salamander_windup.webp?v=1795917725",
+  "w": 600
+ },
+ "sandworm_attack": {
+  "h": 510,
+  "url": "assets/img/sandworm_attack.webp?v=1795918200",
+  "w": 600
+ },
+ "sandworm_defeat": {
+  "h": 365,
+  "url": "assets/img/sandworm_defeat.webp?v=1795918203",
+  "w": 600
+ },
+ "sandworm_hurt": {
+  "h": 600,
+  "url": "assets/img/sandworm_hurt.webp?v=1795918201",
+  "w": 554
+ },
+ "sandworm_idle": {
+  "h": 600,
+  "url": "assets/img/sandworm_idle.webp?v=1795918198",
+  "w": 576
+ },
+ "sandworm_windup": {
+  "h": 577,
+  "url": "assets/img/sandworm_windup.webp?v=1795918199",
+  "w": 600
+ },
+ "scorpion_attack": {
+  "h": 419,
+  "url": "assets/img/scorpion_attack.webp?v=1795917844",
+  "w": 600
+ },
+ "scorpion_defeat": {
+  "h": 349,
+  "url": "assets/img/scorpion_defeat.webp?v=1795917847",
+  "w": 600
+ },
+ "scorpion_hurt": {
+  "h": 586,
+  "url": "assets/img/scorpion_hurt.webp?v=1795917845",
+  "w": 600
+ },
+ "scorpion_idle": {
+  "h": 514,
+  "url": "assets/img/scorpion_idle.webp?v=1795917840",
+  "w": 600
+ },
+ "scorpion_windup": {
+  "h": 579,
+  "url": "assets/img/scorpion_windup.webp?v=1795917842",
+  "w": 600
+ },
+ "seahorse_attack": {
+  "h": 409,
+  "url": "assets/img/seahorse_attack.webp?v=1795917928",
+  "w": 600
+ },
+ "seahorse_defeat": {
+  "h": 246,
+  "url": "assets/img/seahorse_defeat.webp?v=1795917932",
+  "w": 600
+ },
+ "seahorse_hurt": {
+  "h": 549,
+  "url": "assets/img/seahorse_hurt.webp?v=1795917929",
+  "w": 600
+ },
+ "seahorse_idle": {
+  "h": 600,
+  "url": "assets/img/seahorse_idle.webp?v=1795917925",
+  "w": 575
+ },
+ "seahorse_windup": {
+  "h": 554,
+  "url": "assets/img/seahorse_windup.webp?v=1795917926",
+  "w": 600
+ },
+ "shark_attack": {
+  "h": 435,
+  "url": "assets/img/shark_attack.webp?v=1795917880",
+  "w": 600
+ },
+ "shark_defeat": {
+  "h": 322,
+  "url": "assets/img/shark_defeat.webp?v=1795917883",
+  "w": 600
+ },
+ "shark_hurt": {
+  "h": 600,
+  "url": "assets/img/shark_hurt.webp?v=1795917881",
+  "w": 593
+ },
+ "shark_idle": {
+  "h": 584,
+  "url": "assets/img/shark_idle.webp?v=1795917877",
+  "w": 600
+ },
+ "shark_windup": {
+  "h": 583,
+  "url": "assets/img/shark_windup.webp?v=1795917878",
+  "w": 600
+ },
+ "slime_attack": {
+  "h": 434,
+  "url": "assets/img/slime_attack.webp?v=1795918024",
+  "w": 600
+ },
+ "slime_defeat": {
+  "h": 301,
+  "url": "assets/img/slime_defeat.webp?v=1795918026",
+  "w": 600
+ },
+ "slime_hurt": {
+  "h": 520,
+  "url": "assets/img/slime_hurt.webp?v=1795918025",
+  "w": 600
+ },
+ "slime_idle": {
+  "h": 527,
+  "url": "assets/img/slime_idle.webp?v=1795918021",
+  "w": 600
+ },
+ "slime_windup": {
+  "h": 491,
+  "url": "assets/img/slime_windup.webp?v=1795918022",
+  "w": 600
+ },
+ "sloth_attack": {
+  "h": 521,
+  "url": "assets/img/sloth_attack.webp?v=1795918104",
+  "w": 600
+ },
+ "sloth_defeat": {
+  "h": 372,
+  "url": "assets/img/sloth_defeat.webp?v=1795918107",
+  "w": 600
+ },
+ "sloth_hurt": {
+  "h": 563,
+  "url": "assets/img/sloth_hurt.webp?v=1795918105",
+  "w": 600
+ },
+ "sloth_idle": {
+  "h": 565,
+  "url": "assets/img/sloth_idle.webp?v=1795918102",
+  "w": 600
+ },
+ "sloth_windup": {
+  "h": 556,
+  "url": "assets/img/sloth_windup.webp?v=1795918103",
+  "w": 600
+ },
+ "snail_attack": {
+  "h": 429,
+  "url": "assets/img/snail_attack.webp?v=1795917992",
+  "w": 600
+ },
+ "snail_defeat": {
+  "h": 306,
+  "url": "assets/img/snail_defeat.webp?v=1795917995",
+  "w": 600
+ },
+ "snail_hurt": {
+  "h": 533,
+  "url": "assets/img/snail_hurt.webp?v=1795917993",
+  "w": 600
+ },
+ "snail_idle": {
+  "h": 542,
+  "url": "assets/img/snail_idle.webp?v=1795917989",
+  "w": 600
+ },
+ "snail_windup": {
+  "h": 534,
+  "url": "assets/img/snail_windup.webp?v=1795917990",
+  "w": 600
+ },
+ "snake_attack": {
+  "h": 483,
+  "url": "assets/img/snake_attack.webp?v=1795918125",
+  "w": 600
+ },
+ "snake_defeat": {
+  "h": 323,
+  "url": "assets/img/snake_defeat.webp?v=1795918128",
+  "w": 600
+ },
+ "snake_hurt": {
+  "h": 600,
+  "url": "assets/img/snake_hurt.webp?v=1795918126",
+  "w": 526
+ },
+ "snake_idle": {
+  "h": 600,
+  "url": "assets/img/snake_idle.webp?v=1795918123",
+  "w": 541
+ },
+ "snake_windup": {
+  "h": 600,
+  "url": "assets/img/snake_windup.webp?v=1795918124",
+  "w": 552
+ },
+ "snowman_attack": {
+  "h": 529,
+  "url": "assets/img/snowman_attack.webp?v=1795917920",
+  "w": 600
+ },
+ "snowman_defeat": {
+  "h": 356,
+  "url": "assets/img/snowman_defeat.webp?v=1795917923",
+  "w": 600
+ },
+ "snowman_hurt": {
+  "h": 600,
+  "url": "assets/img/snowman_hurt.webp?v=1795917921",
+  "w": 555
+ },
+ "snowman_idle": {
+  "h": 600,
+  "url": "assets/img/snowman_idle.webp?v=1795917918",
+  "w": 560
+ },
+ "snowman_windup": {
+  "h": 600,
+  "url": "assets/img/snowman_windup.webp?v=1795917919",
+  "w": 535
+ },
+ "spider_attack": {
+  "h": 428,
+  "url": "assets/img/spider_attack.webp?v=1795918139",
+  "w": 600
+ },
+ "spider_defeat": {
+  "h": 374,
+  "url": "assets/img/spider_defeat.webp?v=1795918141",
+  "w": 600
+ },
+ "spider_hurt": {
+  "h": 457,
+  "url": "assets/img/spider_hurt.webp?v=1795918139",
+  "w": 600
+ },
+ "spider_idle": {
+  "h": 448,
+  "url": "assets/img/spider_idle.webp?v=1795918135",
+  "w": 600
+ },
+ "spider_windup": {
+  "h": 502,
+  "url": "assets/img/spider_windup.webp?v=1795918136",
+  "w": 600
+ },
+ "squid_attack": {
+  "h": 491,
+  "url": "assets/img/squid_attack.webp?v=1795917950",
+  "w": 600
+ },
+ "squid_defeat": {
+  "h": 280,
+  "url": "assets/img/squid_defeat.webp?v=1795917953",
+  "w": 600
+ },
+ "squid_hurt": {
+  "h": 543,
+  "url": "assets/img/squid_hurt.webp?v=1795917951",
+  "w": 600
+ },
+ "squid_idle": {
+  "h": 568,
+  "url": "assets/img/squid_idle.webp?v=1795917948",
+  "w": 600
+ },
+ "squid_windup": {
+  "h": 600,
+  "url": "assets/img/squid_windup.webp?v=1795917949",
+  "w": 597
+ },
+ "squirrel_attack": {
+  "h": 454,
+  "url": "assets/img/squirrel_attack.webp?v=1795918086",
+  "w": 600
+ },
+ "squirrel_defeat": {
+  "h": 406,
+  "url": "assets/img/squirrel_defeat.webp?v=1795918089",
+  "w": 600
+ },
+ "squirrel_hurt": {
+  "h": 475,
+  "url": "assets/img/squirrel_hurt.webp?v=1795918087",
+  "w": 600
+ },
+ "squirrel_idle": {
+  "h": 495,
+  "url": "assets/img/squirrel_idle.webp?v=1795918084",
+  "w": 600
+ },
+ "squirrel_windup": {
+  "h": 480,
+  "url": "assets/img/squirrel_windup.webp?v=1795918085",
+  "w": 600
+ },
+ "sun_attack": {
+  "h": 586,
+  "url": "assets/img/sun_attack.webp?v=1795917830",
+  "w": 600
+ },
+ "sun_defeat": {
+  "h": 460,
+  "url": "assets/img/sun_defeat.webp?v=1795917833",
+  "w": 600
+ },
+ "sun_hurt": {
+  "h": 600,
+  "url": "assets/img/sun_hurt.webp?v=1795917832",
+  "w": 575
+ },
+ "sun_idle": {
+  "h": 600,
+  "url": "assets/img/sun_idle.webp?v=1795917828",
+  "w": 584
+ },
+ "sun_windup": {
+  "h": 600,
+  "url": "assets/img/sun_windup.webp?v=1795917829",
+  "w": 563
+ },
+ "sunflower_attack": {
+  "h": 449,
+  "url": "assets/img/sunflower_attack.webp?v=1795918176",
+  "w": 600
+ },
+ "sunflower_defeat": {
+  "h": 388,
+  "url": "assets/img/sunflower_defeat.webp?v=1795918179",
+  "w": 600
+ },
+ "sunflower_hurt": {
+  "h": 600,
+  "url": "assets/img/sunflower_hurt.webp?v=1795918177",
+  "w": 534
+ },
+ "sunflower_idle": {
+  "h": 600,
+  "url": "assets/img/sunflower_idle.webp?v=1795918174",
+  "w": 557
+ },
+ "sunflower_windup": {
+  "h": 600,
+  "url": "assets/img/sunflower_windup.webp?v=1795918175",
+  "w": 543
+ },
+ "tanuki_attack": {
+  "h": 441,
+  "url": "assets/img/tanuki_attack.webp?v=1795917850",
+  "w": 600
+ },
+ "tanuki_defeat": {
+  "h": 335,
+  "url": "assets/img/tanuki_defeat.webp?v=1795917853",
+  "w": 600
+ },
+ "tanuki_hurt": {
+  "h": 561,
+  "url": "assets/img/tanuki_hurt.webp?v=1795917851",
+  "w": 600
+ },
+ "tanuki_idle": {
+  "h": 580,
+  "url": "assets/img/tanuki_idle.webp?v=1795917848",
+  "w": 600
+ },
+ "tanuki_windup": {
+  "h": 524,
+  "url": "assets/img/tanuki_windup.webp?v=1795917849",
+  "w": 600
+ },
+ "thorn_attack": {
+  "h": 478,
+  "url": "assets/img/thorn_attack.webp?v=1795846380",
+  "w": 600
+ },
+ "thorn_defeat": {
+  "h": 299,
+  "url": "assets/img/thorn_defeat.webp?v=1795846382",
+  "w": 600
+ },
+ "thorn_hurt": {
+  "h": 582,
+  "url": "assets/img/thorn_hurt.webp?v=1795846385",
+  "w": 600
+ },
+ "thorn_idle": {
+  "h": 600,
+  "url": "assets/img/thorn_idle.webp?v=1795846387",
+  "w": 583
+ },
+ "thorn_windup": {
+  "h": 546,
+  "url": "assets/img/thorn_windup.webp?v=1795846388",
+  "w": 600
+ },
+ "tile_earth": {
+  "h": 176,
+  "url": "assets/img/tile_earth.webp?v=1795846389",
+  "w": 192
+ },
+ "tile_fire": {
+  "h": 192,
+  "url": "assets/img/tile_fire.webp?v=1795846389",
+  "w": 173
+ },
+ "tile_heart": {
+  "h": 169,
+  "url": "assets/img/tile_heart.webp?v=1795846390",
+  "w": 192
+ },
+ "tile_magic": {
+  "h": 192,
+  "url": "assets/img/tile_magic.webp?v=1795898873",
+  "w": 191
+ },
+ "tile_water": {
+  "h": 192,
+  "url": "assets/img/tile_water.webp?v=1795846390",
+  "w": 164
+ },
+ "tile_wood": {
+  "h": 192,
+  "url": "assets/img/tile_wood.webp?v=1795846391",
+  "w": 186
+ },
+ "toad_attack": {
+  "h": 458,
+  "url": "assets/img/toad_attack.webp?v=1795846391",
+  "w": 720
+ },
+ "toad_defeat": {
+  "h": 449,
+  "url": "assets/img/toad_defeat.webp?v=1795846393",
+  "w": 720
+ },
+ "toad_hurt": {
+  "h": 659,
+  "url": "assets/img/toad_hurt.webp?v=1795846395",
+  "w": 720
+ },
+ "toad_idle": {
+  "h": 720,
+  "url": "assets/img/toad_idle.webp?v=1795846396",
+  "w": 643
+ },
+ "toad_windup": {
+  "h": 720,
+  "url": "assets/img/toad_windup.webp?v=1795846398",
+  "w": 646
+ },
+ "toaster_attack": {
+  "h": 442,
+  "url": "assets/img/toaster_attack.webp?v=1795917768",
+  "w": 600
+ },
+ "toaster_defeat": {
+  "h": 396,
+  "url": "assets/img/toaster_defeat.webp?v=1795917772",
+  "w": 600
+ },
+ "toaster_hurt": {
+  "h": 564,
+  "url": "assets/img/toaster_hurt.webp?v=1795917770",
+  "w": 600
+ },
+ "toaster_idle": {
+  "h": 578,
+  "url": "assets/img/toaster_idle.webp?v=1795917766",
+  "w": 600
+ },
+ "toaster_windup": {
+  "h": 471,
+  "url": "assets/img/toaster_windup.webp?v=1795917768",
+  "w": 600
+ },
+ "topiary_attack": {
+  "h": 408,
+  "url": "assets/img/topiary_attack.webp?v=1795918163",
+  "w": 600
+ },
+ "topiary_defeat": {
+  "h": 320,
+  "url": "assets/img/topiary_defeat.webp?v=1795918166",
+  "w": 600
+ },
+ "topiary_hurt": {
+  "h": 524,
+  "url": "assets/img/topiary_hurt.webp?v=1795918164",
+  "w": 600
+ },
+ "topiary_idle": {
+  "h": 589,
+  "url": "assets/img/topiary_idle.webp?v=1795918160",
+  "w": 600
+ },
+ "topiary_windup": {
+  "h": 600,
+  "url": "assets/img/topiary_windup.webp?v=1795918161",
+  "w": 525
+ },
+ "tortoise_attack": {
+  "h": 480,
+  "url": "assets/img/tortoise_attack.webp?v=1795917788",
+  "w": 600
+ },
+ "tortoise_defeat": {
+  "h": 452,
+  "url": "assets/img/tortoise_defeat.webp?v=1795917790",
+  "w": 600
+ },
+ "tortoise_hurt": {
+  "h": 600,
+  "url": "assets/img/tortoise_hurt.webp?v=1795917789",
+  "w": 592
+ },
+ "tortoise_idle": {
+  "h": 559,
+  "url": "assets/img/tortoise_idle.webp?v=1795917786",
+  "w": 600
+ },
+ "tortoise_windup": {
+  "h": 600,
+  "url": "assets/img/tortoise_windup.webp?v=1795917787",
+  "w": 550
+ },
+ "totem_attack": {
+  "h": 503,
+  "url": "assets/img/totem_attack.webp?v=1795918182",
+  "w": 600
+ },
+ "totem_defeat": {
+  "h": 458,
+  "url": "assets/img/totem_defeat.webp?v=1795918184",
+  "w": 600
+ },
+ "totem_hurt": {
+  "h": 600,
+  "url": "assets/img/totem_hurt.webp?v=1795918183",
+  "w": 528
+ },
+ "totem_idle": {
+  "h": 598,
+  "url": "assets/img/totem_idle.webp?v=1795918180",
+  "w": 600
+ },
+ "totem_windup": {
+  "h": 600,
+  "url": "assets/img/totem_windup.webp?v=1795918181",
+  "w": 569
+ },
+ "treant_attack": {
+  "h": 451,
+  "url": "assets/img/treant_attack.webp?v=1795918042",
+  "w": 600
+ },
+ "treant_defeat": {
+  "h": 405,
+  "url": "assets/img/treant_defeat.webp?v=1795918046",
+  "w": 600
+ },
+ "treant_hurt": {
+  "h": 561,
+  "url": "assets/img/treant_hurt.webp?v=1795918044",
+  "w": 600
+ },
+ "treant_idle": {
+  "h": 600,
+  "url": "assets/img/treant_idle.webp?v=1795918040",
+  "w": 533
+ },
+ "treant_windup": {
+  "h": 599,
+  "url": "assets/img/treant_windup.webp?v=1795918041",
+  "w": 600
+ },
+ "triceratops_attack": {
+  "h": 426,
+  "url": "assets/img/triceratops_attack.webp?v=1795918248",
+  "w": 600
+ },
+ "triceratops_defeat": {
+  "h": 312,
+  "url": "assets/img/triceratops_defeat.webp?v=1795918250",
+  "w": 600
+ },
+ "triceratops_hurt": {
+  "h": 569,
+  "url": "assets/img/triceratops_hurt.webp?v=1795918249",
+  "w": 600
+ },
+ "triceratops_idle": {
+  "h": 554,
+  "url": "assets/img/triceratops_idle.webp?v=1795918244",
+  "w": 600
+ },
+ "triceratops_windup": {
+  "h": 600,
+  "url": "assets/img/triceratops_windup.webp?v=1795918245",
+  "w": 533
+ },
+ "walrus_attack": {
+  "h": 413,
+  "url": "assets/img/walrus_attack.webp?v=1795917900",
+  "w": 600
+ },
+ "walrus_defeat": {
+  "h": 342,
+  "url": "assets/img/walrus_defeat.webp?v=1795917903",
+  "w": 600
+ },
+ "walrus_hurt": {
+  "h": 532,
+  "url": "assets/img/walrus_hurt.webp?v=1795917901",
+  "w": 600
+ },
+ "walrus_idle": {
+  "h": 551,
+  "url": "assets/img/walrus_idle.webp?v=1795917897",
+  "w": 600
+ },
+ "walrus_windup": {
+  "h": 516,
+  "url": "assets/img/walrus_windup.webp?v=1795917898",
+  "w": 600
+ },
+ "weasel_attack": {
+  "h": 437,
+  "url": "assets/img/weasel_attack.webp?v=1795917775",
+  "w": 600
+ },
+ "weasel_defeat": {
+  "h": 395,
+  "url": "assets/img/weasel_defeat.webp?v=1795917778",
+  "w": 600
+ },
+ "weasel_hurt": {
+  "h": 519,
+  "url": "assets/img/weasel_hurt.webp?v=1795917776",
+  "w": 600
+ },
+ "weasel_idle": {
+  "h": 514,
+  "url": "assets/img/weasel_idle.webp?v=1795917773",
+  "w": 600
+ },
+ "weasel_windup": {
+  "h": 478,
+  "url": "assets/img/weasel_windup.webp?v=1795917774",
+  "w": 600
+ },
+ "whelp_attack": {
+  "h": 423,
+  "url": "assets/img/whelp_attack.webp?v=1795917734",
+  "w": 600
+ },
+ "whelp_defeat": {
+  "h": 304,
+  "url": "assets/img/whelp_defeat.webp?v=1795917737",
+  "w": 600
+ },
+ "whelp_hurt": {
+  "h": 508,
+  "url": "assets/img/whelp_hurt.webp?v=1795917735",
+  "w": 600
+ },
+ "whelp_idle": {
+  "h": 518,
+  "url": "assets/img/whelp_idle.webp?v=1795917731",
+  "w": 600
+ },
+ "whelp_windup": {
+  "h": 525,
+  "url": "assets/img/whelp_windup.webp?v=1795917732",
+  "w": 600
+ },
+ "witch_attack": {
+  "h": 464,
+  "url": "assets/img/witch_attack.webp?v=1795904491",
+  "w": 600
+ },
+ "witch_defeat": {
+  "h": 335,
+  "url": "assets/img/witch_defeat.webp?v=1795904493",
+  "w": 600
+ },
+ "witch_hurt": {
+  "h": 550,
+  "url": "assets/img/witch_hurt.webp?v=1795904492",
+  "w": 600
+ },
+ "witch_idle": {
+  "h": 600,
+  "url": "assets/img/witch_idle.webp?v=1795903182",
+  "w": 570
+ },
+ "witch_windup": {
+  "h": 578,
+  "url": "assets/img/witch_windup.webp?v=1795904490",
+  "w": 600
+ },
+ "yeti_attack": {
+  "h": 358,
+  "url": "assets/img/yeti_attack.webp?v=1795917914",
+  "w": 600
+ },
+ "yeti_defeat": {
+  "h": 357,
+  "url": "assets/img/yeti_defeat.webp?v=1795917917",
+  "w": 600
+ },
+ "yeti_hurt": {
+  "h": 549,
+  "url": "assets/img/yeti_hurt.webp?v=1795917915",
+  "w": 600
+ },
+ "yeti_idle": {
+  "h": 559,
+  "url": "assets/img/yeti_idle.webp?v=1795917911",
+  "w": 600
+ },
+ "yeti_windup": {
+  "h": 592,
+  "url": "assets/img/yeti_windup.webp?v=1795917912",
+  "w": 600
+ }
+}
