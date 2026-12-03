@@ -86,6 +86,10 @@ export function icon(ctx, kind, x, y, s, color = '#fff') {
       ctx.quadraticCurveTo(-s * 0.48, s * 0.18, -s * 0.46, -s * 0.38); ctx.quadraticCurveTo(-s * 0.32, -s * 0.36, 0, -s * 0.5); ctx.closePath();
       ctx.fillStyle = '#F5C451'; ctx.fill(); ctx.lineWidth = s * 0.09; ctx.strokeStyle = INK; ctx.stroke();
       ctx.fillStyle = '#FFFFFF'; rr(ctx, -s * 0.07, -s * 0.24, s * 0.14, s * 0.48, s * 0.05); ctx.fill(); rr(ctx, -s * 0.22, -s * 0.07, s * 0.44, s * 0.14, s * 0.05); ctx.fill(); break;
+    case 'help': {    // tutorial: a question mark
+      ctx.font = `900 ${Math.round(s * 1.3)}px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('?', 0, s * 0.04); break;
+    }
     case 'globe':     // language
       ctx.lineWidth = s * 0.1; ctx.beginPath(); ctx.arc(0, 0, s * 0.46, 0, 6.283); ctx.stroke();
       ctx.beginPath(); ctx.ellipse(0, 0, s * 0.2, s * 0.46, 0, 0, 6.283); ctx.stroke();

@@ -112,5 +112,6 @@
   "boss_bulldog": "ブルドーザー・ブル",
   "boss_goat": "やまのぼりヤギ",
   "load_failed": "読み込みに失敗しました。タップで再試行",
-  "language": "言語"
+  "language": "言語",
+  "tips_on": "チュートリアルをもう一度表示します"
 }

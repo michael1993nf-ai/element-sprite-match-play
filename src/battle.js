@@ -19,8 +19,9 @@ const TIER_MULT = [1, 1.5, 2.2];
 const PRAISE = ['Good!', 'Great!', 'Excellent!', 'Amazing!', 'Unbelievable!'];
 const N = 7, CELL = 140;
 const MAX_HZ = 6, HZ_LIFE = 20;   // hazards on the board at most; seconds before a rock/vine/bubble crumbles
-// one flat-colour copy of an image's silhouette (cached), used for the elite boss's rim
-const tintCache = new Map();
+// one flat-colour copy of an image's silhouette (cached), used for the elite boss's rim; weak, so released boss art
+// takes its copy with it (a Map kept every elite pose ever drawn alive)
+const tintCache = new WeakMap();
 function tinted(img, color) {
   const key = img; let c = tintCache.get(key);
   if (c) return c;
@@ -39,7 +40,7 @@ export class Battle {
     this.boss = { hp: this.L.hp, max: this.L.hp, ghost: 1, pose: 'idle', poseT: 0, x: 800, y: 0, sc: 0.6, sx: 1, sy: 1, ox: 600, oy: 0, flash: 0 };
     this.charge = 0; this.period = this.L.period; this.tele = false; this.attacking = false; this.enraged = false;
     this.state = 'intro'; this.busy = true; this.casting = false; this.castQueue = [];
-    this.sel = null; this.drag = null; this.lastInput = 0; this.hint = null; this.tutorial = li === 0;
+    this.sel = null; this.drag = null; this.lastInput = 0; this.hint = null; this.guide = null;
     this.freeze = 0; this.slow = 1; this.shakeA = 0; this.flash = 0; this.flashColor = '#fff'; this.tint = 0; this.alarm = 0;
     this.result = null; this.paused = false; this.buttons = {};
     this.layout(game.DH, game.safeTop, game.safeBottom);
@@ -55,7 +56,9 @@ export class Battle {
       // composition (hero spot ~25 %, boss ledge ~74 % of the art) and is scaled up until it fills the full height.
       const S = N * CELL;
       this.bx = this.DW - 60 - S; this.by = Math.max(40, (DH - S) / 2);
-      const pw = this.bx - 40, floor = DH * 0.78;
+      // the floor sits at most 240 above the bottom: the art turns dark under ~40 % of its height (that part sits behind
+      // the portrait board), and a taller-than-16:9 window (iPad / 4:3) used to show a dark band under the stage
+      const pw = this.bx - 40, floor = DH - Math.min(DH * 0.22, 240);
       const bw = Math.max(pw * 1.28, (floor / 0.335) * 0.5625), bh = bw / 0.5625;
       this.stage = { w: pw, cx: pw / 2 };
       this.bg = { x: pw / 2 - bw / 2, y: floor - bh * 0.335, w: bw, h: bh };
@@ -110,6 +113,7 @@ export class Battle {
     await ck.wait(1.7);
     ck.tween(this.banner, { a: 0 }, 0.3);
     this.state = 'play'; this.busy = false; this.lastInput = ck.t;
+    if (!this.game.tutSeen('swap')) this.startGuide('swap');
     platform.start();
   }
 
@@ -150,7 +154,7 @@ export class Battle {
       const bad = !B.movable(a) ? ta : tb;
       this.wiggle(bad); this.sfx.play('nope'); return;
     }
-    this.busy = true; this.tutorial = false; this.sfx.play('swap');
+    this.busy = true; this.sfx.play('swap');
     const ck = this.clock;
     await Promise.all([ck.tween(ta, { x: this.cx(b.c), y: this.cy(b.r) }, 0.13, Ease.inOutQuad), ck.tween(tb, { x: this.cx(a.c), y: this.cy(a.r) }, 0.13, Ease.inOutQuad)]);
     B.swap(a, b); this.snap(ta, b.r, b.c); this.snap(tb, a.r, a.c);
@@ -161,6 +165,7 @@ export class Battle {
       this.snap(ta, a.r, a.c); this.snap(tb, b.r, b.c);
       this.busy = false; return;
     }
+    if (this.guide?.k === 'swap') this.endGuide(true);
     await this.resolve({ a, b }, seeds);
     this.busy = false;
   }
@@ -280,14 +285,14 @@ export class Battle {
         else ck.wait(Math.max(0, m.at - 0.05)).then(() => { ck.tween(tl, { s: 1.15, flash: 0.9 }, 0.05, Ease.outQuad); });
         ck.wait(m.at).then(() => {
           tl.s = 0; tl.a = 0; tl.flash = 0;
-          if (tl.hz) this.clearHazard(tl);
+          if (tl.hz) this.clearHazard(tl, true);
           this.tileBurst(tl, m.big, rm.size > 20);   // lite: huge clears would put hundreds of bits on screen (PERF-5)
           if (TYPES.includes(tl.t)) ck.wait(0.05).then(() => this.spawnOrb(tl.t, tl.x, tl.y, m.big, m.last));
         });
       }
       for (const p of removed) for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
         const tl = B.get(p.r + dr, p.c + dc);
-        if (tl && tl.hz && !rm.has(key(p.r + dr, p.c + dc))) this.clearHazard(tl);
+        if (tl && tl.hz && !rm.has(key(p.r + dr, p.c + dc))) this.clearHazard(tl, true);
       }
       // praise callout: the bigger the match, the blast or the cascade, the bigger the word; after the burst, above it
       const level = Math.max(bestTier === 3 ? 4 : bestTier === 2 ? 2 : 0, chain >= 5 ? 5 : chain >= 4 ? 4 : chain >= 3 ? 3 : chain >= 2 ? 1 : 0, blastLevel);
@@ -374,6 +379,7 @@ export class Battle {
 
   // Bomb piece: hit-stop, a fat shockwave that covers the blast area, centre light, sparks, shake.
   bombFx(x, y, col, k) {
+    if (!this.game.tutSeen('bomb')) { this.game.tutMark('bomb'); if (this.guide?.k === 'bomb') this.guide = null; }
     this.freeze = Math.max(this.freeze, 0.05 * k);
     this.shake(16 * k);
     this.ring(x, y, col[1], 2, 330 * k, 0.4, 34); this.clock.wait(0.06).then(() => this.ring(x, y, '#FFFFFF', 1, 260 * k, 0.35, 16));
@@ -426,6 +432,7 @@ export class Battle {
     this.ring(tl.x, tl.y, '#FFFFFF', 1, 150, 0.35, 12);
     this.sparkle(tl.x, tl.y, '#FFF1B8', 1.6);
     this.sfx.play('special', { kind });
+    if (kind === 'bomb' && !this.guide && !this.game.tutSeen('bomb')) this.startGuide('bomb', [tl]);
   }
 
   snap(tl, r, c) { if (this.board.get(r, c) === tl) { tl.x = this.cx(c); tl.y = this.cy(r); } }
@@ -679,6 +686,7 @@ export class Battle {
 
   heal(c) {
     if (this.state !== 'play') return;
+    if (!this.game.tutSeen('heart')) { this.game.tutMark('heart'); if (this.guide?.k === 'heart') this.guide = null; }
     const H = this.hero, want = Math.round(c.n * 3 * TIER_MULT[c.tier - 1]), before = H.hp;
     H.hp = Math.min(H.max, H.hp + want);
     const amt = Math.round(H.hp - before);           // show what was really healed (98 HP + 9 shows +2)
@@ -699,6 +707,7 @@ export class Battle {
     this.hpShake = 6 + c.tier * 6;
     const bc = this.bossCore();
     this.texts.push(new FloatText({ text: String(amt), x: bc.x + rand(-40, 40), y: bc.y - 90 + rand(-20, 20), size: 60 + c.tier * 26, color: COLORS[c.el][1], life: 1 + c.tier * 0.15 }));
+    if (mult !== 1 && !this.game.tutSeen('counter')) { this.game.tutMark('counter'); this.adviceCue = { t: 3.2, up: mult > 1 }; }
     if (mult !== 1) this.texts.push(new FloatText({ text: mult > 1 ? '×1.5' : '×0.75', x: bc.x + 120, y: bc.y - 160, size: 40, color: mult > 1 ? '#FFE066' : '#B9B4D6', life: 0.9 }));
     if (B.hp <= 0) this.win();   // user 2026-11-28: the fight ends at the KO, queued attacks are dropped
   }
@@ -706,6 +715,7 @@ export class Battle {
   // ------------------------------------------------------------------ boss ----
   updateBoss(dt) {
     if (this.state !== 'play' || this.attacking) return;
+    if (this.guide?.k === 'swap') return;              // the first move is learnt without the clock running
     const idle = this.clock.t - this.lastInput > 4;     // user decision: casual pace, boss slows while the player thinks
     this.charge += (dt * (idle ? 0.5 : 1)) / this.period;
     if (!this.tele && this.charge >= 1 - 1.6 / this.period) {
@@ -779,6 +789,8 @@ export class Battle {
         return;
       }
       ck.tween(tl.hz, { s: 1 }, 0.3, Ease.outBack);
+      if (this.guide?.k === 'hazard') this.guide.tiles.push(tl);
+      else if (!this.guide && !this.game.tutSeen('hazard')) this.startGuide('hazard', [tl]);
       this.hint = null;                       // the hint may point at the cell that was just locked
       ck.wait(0.35).then(() => this.ensureMove());
       this.sfx.play('splat'); this.squash(tl);
@@ -786,8 +798,9 @@ export class Battle {
     });
   }
 
-  clearHazard(tl) {
+  clearHazard(tl, byMatch = false) {
     const kind = tl.hz.k; tl.hz = null;
+    if (byMatch && this.guide?.k === 'hazard') this.endGuide(true);
     this.parts.burst(tl.x, tl.y, kind === 'lava' ? COLORS.fire[1] : kind === 'vines' ? COLORS.wood[1] : kind === 'rock' ? COLORS.earth[1] : '#E8FBFF', 12, { max: 420, life: 0.5 });
     this.sfx.play('splat');
   }
@@ -864,14 +877,19 @@ export class Battle {
     this.buttons.p1 = { x: dx + 320, y: cy - 60, w: 440, h: 120, label: t('resume'), primary: true, act: 'resume' };
     this.buttons.p2 = { x: dx + 320, y: cy + 90, w: 210, h: 100, icon: 'retry', act: 'retry' };
     this.buttons.p3 = { x: dx + 550, y: cy + 90, w: 210, h: 100, icon: 'map', act: 'menu' };
-    this.buttons.p4 = { x: dx + 435, y: cy + 220, w: 210, h: 100, icon: this.sfx.on ? 'sound' : 'mute', act: 'sound' };
+    this.buttons.p4 = { x: dx + 320, y: cy + 220, w: 210, h: 100, icon: this.sfx.on ? 'sound' : 'mute', act: 'sound' };
+    this.buttons.p5 = { x: dx + 550, y: cy + 220, w: 210, h: 100, icon: 'help', act: 'tips' };
   }
   pauseTap(x, y) {
-    for (const k of ['p1', 'p2', 'p3', 'p4']) {
+    for (const k of ['p1', 'p2', 'p3', 'p4', 'p5']) {
       const b = this.buttons[k]; if (!hit(b, x, y)) continue;
-      this.sfx.play('ui');
-      if (b.act === 'resume') { this.paused = false; this.lastInput = this.clock.t; }
+      this.sfx.play('ui'); this.game.stillDrawn = null;   // the paused frame is drawn once: redraw it (sound icon)
+      if (b.act === 'resume') { this.setPaused(false); this.lastInput = this.clock.t; }   // setPaused: tells Poki play resumed
       else if (b.act === 'sound') { this.game.toggleSound(); b.icon = this.sfx.on ? 'sound' : 'mute'; }
+      else if (b.act === 'tips') {   // replay the tutorial: every step shows again, starting with the first move
+        this.game.tutReset(); this.game.toast(t('tips_on'), null);
+        if (this.state === 'play') this.startGuide('swap');
+      }
       else this.game.action(b.act, this.li);
       return;
     }
@@ -912,9 +930,12 @@ export class Battle {
         if (tl.hz.t <= 0) { this.clearHazard(tl); this.puff(this.img.fx_fire_burst, tl.x, tl.y, 0.2, 0.4, 0.35, { top: true }); this.heroHit(4, this.heroCore()); }
       } else if (tl.hz && (tl.hz.age = (tl.hz.age || 0) + dt) > HZ_LIFE) this.clearHazard(tl);   // rocks, vines, bubbles crumble after a while
     }
-    // hint after a pause in play (and the first-level tutorial)
-    // hint after a pause; much sooner when only one or two moves are left (they can be hard to spot)
-    if (this.state === 'play' && !this.busy && !this.hint && this.clock.t - this.lastInput > (this.tutorial ? 1.2 : this.fewMoves ? 3 : 7)) this.hint = this.board.findMove();
+    if (this.adviceCue && (this.adviceCue.t -= dt) <= 0) this.adviceCue = null;
+    this.updateGuide(dt);
+    // hint after a pause: sooner on the first levels (ONBOARDING: 2-3 s on level 1), and when only one or two moves are
+    // left (they can be hard to spot)
+    const wait = this.li === 0 ? 2.5 : this.li < 3 ? 4 : this.fewMoves ? 3 : 7;
+    if (this.state === 'play' && !this.busy && !this.hint && this.clock.t - this.lastInput > wait) this.hint = this.board.findMove();
     if ((this.fewCheck = (this.fewCheck || 0) + dt) > 0.5) { this.fewCheck = 0; this.fewMoves = this.board.moveCells(3).n <= 2; }
     // a stale hint (its cells got locked) is dropped; and twice a second make sure the board still has a move
     if (this.hint && !this.busy && !this.board.isMove(this.hint[0], this.hint[1])) this.hint = null;
@@ -1048,7 +1069,7 @@ export class Battle {
       ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = this.boardFlash.a; ctx.fillStyle = this.boardFlash.color; ctx.fillRect(x, y, S, S);
     }
     ctx.restore();
-    if (this.tutorial && this.hint && this.state === 'play') this.drawHand(ctx, T);
+    if (this.guide && this.state === 'play') this.drawGuide(ctx, T);
   }
 
   // Special pieces read at a glance: a coloured pulse behind them, and on top white arrows (line) or
@@ -1114,15 +1135,69 @@ export class Battle {
     } else drawBubble(ctx, tl.x, tl.y, 66 * s, 1, T);
   }
 
-  drawHand(ctx, T) {
-    const [a, b] = this.hint, ta = this.board.get(a.r, a.c), tb = this.board.get(b.r, b.c);
-    const k = (T * 0.8) % 1, e = k < 0.2 ? 0 : k > 0.75 ? 1 : (k - 0.2) / 0.55;
-    const x = ta.x + (tb.x - ta.x) * Ease.inOutQuad(e) + 30, y = ta.y + (tb.y - ta.y) * Ease.inOutQuad(e) + 40;
-    ctx.save(); ctx.globalAlpha = k > 0.85 ? (1 - k) / 0.15 : 1;
-    ctx.translate(x, y); ctx.rotate(-0.35);
-    ctx.fillStyle = '#FFF6E8'; ctx.strokeStyle = INK; ctx.lineWidth = 6;
-    rr(ctx, -18, -10, 36, 90, 18); ctx.fill(); ctx.stroke();          // finger
-    rr(ctx, -34, 40, 72, 70, 26); ctx.fill(); ctx.stroke();           // palm
+  // ------------------------------------------------------------------ tutorial ----
+  // Opening tutorial (user 2026-12-03, method: GameStudioLibrary/feel-ux/ONBOARDING.md). Taught in play, no text: a hand
+  // (touch) or cursor (mouse) shows a real move. First move on a new save: shown at once, the boss waits for it. Later,
+  // once each, when it first comes up: a hazard (ring + a move that clears it), low health (a heart move), the first
+  // bomb (ring + a move that sets it off), the first strong/weak hit (the HUD advice lights up). Seen steps are saved;
+  // the pause menu can turn them all back on.
+  startGuide(k, tiles = null) { this.guide = { k, tiles, move: null, t: 0, check: 1 }; }
+  endGuide(done) { if (done && this.guide) this.game.tutMark(this.guide.k); this.guide = null; }
+  posOf(tl) { for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (this.board.g[r][c] === tl) return { r, c }; return null; }
+  guideMove() {
+    const G = this.guide, B = this.board;
+    if (G.k === 'swap') { const s = strongVs(this.L.el); return B.findMoveWhere(gs => gs.some(g => g.t === s)) || B.findMove(); }
+    if (G.k === 'heart') return B.findMoveWhere(gs => gs.some(g => g.t === 'heart'));
+    if (G.k === 'bomb') return B.findMoveWhere((gs, two) => two.some(tl => G.tiles.includes(tl)) || gs.some(g => g.tiles.some(tl => G.tiles.includes(tl))));
+    if (G.k === 'hazard') {
+      const hz = G.tiles.map(tl => this.posOf(tl)).filter(Boolean);
+      return B.findMoveWhere(gs => gs.some(g => g.cells.some(p => hz.some(h => Math.abs(h.r - p.r) + Math.abs(h.c - p.c) <= 1))));
+    }
+    return null;
+  }
+  updateGuide(dt) {
+    if (this.state !== 'play') return;
+    if (!this.guide) {
+      if (this.hero.hp <= 70 && !this.busy && !this.game.tutSeen('heart')) this.startGuide('heart');
+      return;
+    }
+    const G = this.guide; G.t += dt;
+    if (G.tiles) {   // the hazard or bomb it points at is gone (crumbled, burnt out, blown up): nothing left to show
+      G.tiles = G.tiles.filter(tl => this.posOf(tl) && (G.k === 'hazard' ? tl.hz : tl.sp === 'bomb'));
+      if (!G.tiles.length) { this.guide = null; return; }
+    }
+    if (G.k !== 'swap' && G.t > 25) { this.guide = null; return; }   // not taken up: try again another time
+    if ((G.check += dt) > 0.4) { G.check = 0; G.move = this.busy ? null : G.move && this.board.isMove(G.move[0], G.move[1]) ? G.move : this.guideMove(); }
+    // the first move shows at once; later steps wait until the player pauses
+    G.show = !!G.move && !this.busy && (G.k === 'swap' || this.clock.t - this.lastInput > 1.5);
+    if (G.show) this.hint = G.move;
+  }
+  drawGuide(ctx, T) {
+    const G = this.guide;
+    if (G.tiles) for (const tl of G.tiles) {   // a pulsing ring on the new thing
+      const k = (T * 1.2) % 1;
+      ctx.save(); ctx.globalAlpha = 1 - k; ctx.lineWidth = 10; ctx.strokeStyle = '#FFE7A3';
+      ctx.beginPath(); ctx.arc(tl.x, tl.y, 70 + k * 40, 0, 6.283); ctx.stroke(); ctx.restore();
+    }
+    if (!G.show) return;
+    const [a, b] = G.move, ta = this.board.get(a.r, a.c), tb = this.board.get(b.r, b.c);
+    if (!ta || !tb) return;
+    const k = (T * 0.8) % 1, e = k < 0.2 ? 0 : k > 0.75 ? 1 : (k - 0.2) / 0.55, m = Ease.inOutQuad(e);
+    const x = ta.x + (tb.x - ta.x) * m, y = ta.y + (tb.y - ta.y) * m;
+    ctx.save(); ctx.globalAlpha = k > 0.85 ? (1 - k) / 0.15 : Math.min(1, k * 8);
+    if (k > 0.12 && k < 0.8) {   // pressed: a soft dot where the drag holds the gem
+      ctx.beginPath(); ctx.arc(x, y, 30, 0, 6.283); ctx.fillStyle = 'rgba(255,246,232,0.45)'; ctx.fill();
+    }
+    ctx.translate(x, y); ctx.scale(1.4, 1.4);    // big enough to read on a phone
+    ctx.fillStyle = '#FFF6E8'; ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.lineJoin = 'round';
+    if (this.game.pointer === 'mouse') {   // mouse: an arrow cursor dragging
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 92); ctx.lineTo(22, 70); ctx.lineTo(38, 106); ctx.lineTo(54, 98);
+      ctx.lineTo(38, 63); ctx.lineTo(68, 63); ctx.closePath(); ctx.fill(); ctx.stroke();
+    } else {                                // touch: a finger swiping
+      ctx.translate(30, 40); ctx.rotate(-0.35);
+      rr(ctx, -18, -50, 36, 90, 18); ctx.fill(); ctx.stroke();          // finger
+      rr(ctx, -34, 0, 72, 70, 26); ctx.fill(); ctx.stroke();            // palm
+    }
     ctx.restore();
   }
 
@@ -1152,6 +1227,13 @@ export class Battle {
     const sEl = strongVs(this.L.el), wEl = weakVs(this.L.el);
     const ay = y + 150, bounce = Math.sin(T * 4) * 4;
     rr(ctx, 760, ay - 40, 280, 80, 40); ctx.fillStyle = 'rgba(20,14,50,0.6)'; ctx.fill();
+    if (this.adviceCue) {   // first strong / weak hit: light up the half of the advice that just applied
+      const cx = this.adviceCue.up ? 836 : 966, p = 1 + Math.abs(Math.sin(T * 5)) * 0.15, a = Math.min(1, this.adviceCue.t);
+      ctx.save(); ctx.globalAlpha = a; ctx.globalCompositeOperation = 'lighter';
+      ctx.drawImage(glow(this.adviceCue.up ? '#7CFF8A' : '#FF8A8A', 128), cx - 110 * p, ay - 110 * p, 220 * p, 220 * p);
+      ctx.restore(); ctx.save(); ctx.globalAlpha = a; ctx.lineWidth = 6; ctx.strokeStyle = '#FFE7A3';
+      rr(ctx, cx - 66 * p, ay - 42 * p, 132 * p, 84 * p, 40); ctx.stroke(); ctx.restore();
+    }
     drawImg(ctx, this.img['tile_' + sEl], 810, ay, { sc: 62 / 192 });
     icon(ctx, 'up', 862, ay + bounce, 40, '#7CFF8A');
     drawImg(ctx, this.img['tile_' + wEl], 940, ay, { sc: 62 / 192, a: 0.75 });
@@ -1171,7 +1253,7 @@ export class Battle {
     panel(ctx, 270, cy - 230, 540, 580);
     text(ctx, t('paused'), 540, cy - 140, 72, { color: '#FFE7A3' });
     ctx.restore();
-    for (const k of ['p1', 'p2', 'p3', 'p4']) button(ctx, this.buttons[k]);
+    for (const k of ['p1', 'p2', 'p3', 'p4', 'p5']) button(ctx, this.buttons[k]);
   }
 
   drawResult(ctx, T) {
@@ -1179,7 +1261,7 @@ export class Battle {
     ctx.save(); ctx.globalAlpha = r.a;
     ctx.fillStyle = 'rgba(12,8,28,0.55)'; ctx.fillRect(0, 0, this.DW, this.DH);
     ctx.translate(this.DW / 2 - 540, r.y);
-    panel(ctx, 160, cy - 300, 760, r.won ? 740 : 560);
+    panel(ctx, 160, cy - 300, 760, 740);   // both cards hold two button rows (the defeat card was 560: its buttons hung off it)
     text(ctx, r.won ? t('victory') : t('defeat'), 540, cy - 200, 96, { color: r.won ? '#FFE066' : '#C9C3E8' });
     if (r.won) {
       for (let i = 0; i < 3; i++) {

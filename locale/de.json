@@ -112,5 +112,6 @@
   "boss_bulldog": "Bulldozer-Bulldogge",
   "boss_goat": "Bergziege",
   "load_failed": "Laden fehlgeschlagen. Tippen zum Wiederholen.",
-  "language": "Sprache"
+  "language": "Sprache",
+  "tips_on": "Tipps werden wieder angezeigt"
 }

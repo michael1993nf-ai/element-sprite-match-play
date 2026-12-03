@@ -112,5 +112,6 @@
   "boss_bulldog": "Bouledogue Bulldozer",
   "boss_goat": "Chèvre Alpiniste",
   "load_failed": "Échec du chargement. Touchez pour réessayer.",
-  "language": "Langue"
+  "language": "Langue",
+  "tips_on": "Les astuces sont réactivées"
 }

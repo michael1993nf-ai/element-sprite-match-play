@@ -112,5 +112,6 @@
   "boss_bulldog": "Bulldog Excavadora",
   "boss_goat": "Cabra Montañera",
   "load_failed": "Error de carga. Toca para reintentar.",
-  "language": "Idioma"
+  "language": "Idioma",
+  "tips_on": "Los consejos vuelven a mostrarse"
 }

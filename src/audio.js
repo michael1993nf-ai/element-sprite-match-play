@@ -95,7 +95,7 @@ export class Sfx {
     src.buffer = s.b; src.playbackRate.value = rate;
     v.gain.value = g(TIER_DB[tier]) * s.norm * gainMul;
     src.connect(v); v.connect(this.comp); src.start(0, s.off);
-    this.live++; src.onended = () => { this.live--; };
+    const c = this.ctx; this.live++; src.onended = () => { if (c === this.ctx) this.live--; };   // a rebuild reset the count
     return handle ? { src, v } : true;
   }
 
@@ -162,7 +162,7 @@ export class Sfx {
     v.gain.linearRampToValueAtTime(g(TIER_DB[tier]) * peak, t + a);
     v.gain.exponentialRampToValueAtTime(0.0001, t + a + dur);
     v.connect(this.comp);
-    this.live++; setTimeout(() => { this.live--; }, (a + dur) * 1000 + 50);
+    const c = this.ctx; this.live++; setTimeout(() => { if (c === this.ctx) this.live--; }, (a + dur) * 1000 + 50);
     return v;
   }
   _osc(type, f0, f1, tier, a, peak, dur, delay = 0) {

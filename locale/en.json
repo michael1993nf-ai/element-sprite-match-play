@@ -112,5 +112,6 @@
   "boss_bulldog": "Bulldozer Bulldog",
   "boss_goat": "Mountain Goat",
   "load_failed": "Couldn't load. Tap to retry.",
-  "language": "Language"
+  "language": "Language",
+  "tips_on": "Tips are back on"
 }

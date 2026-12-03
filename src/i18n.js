@@ -25,12 +25,19 @@ async function fetchTable(l) {
   return null;
 }
 
+// Only the latest request wins, and the language only changes once its table is here: picking French then German on a
+// slow network used to end in English. Returns false if the table failed to load (the current language stays), null if
+// a later request replaced this one.
+let req = 0;
 export async function setLang(l) {
-  lang = LANGS.includes(l) ? l : 'en';
+  const want = LANGS.includes(l) ? l : 'en', my = ++req;
   if (!tables.en.title) tables.en = (await fetchTable('en')) || {};
-  if (lang !== 'en' && !tables[lang]) tables[lang] = await fetchTable(lang);
-  if (lang !== 'en' && !tables[lang]) { delete tables[lang]; lang = 'en'; }   // table failed to load: English, marked as such
+  if (want !== 'en' && !tables[want]) { const tb = await fetchTable(want); if (tb) tables[want] = tb; }
+  if (my !== req) return null;
+  const ok = want === 'en' || !!tables[want];
+  if (ok) lang = want;
   document.documentElement.lang = lang;
+  return ok;
 }
 export const getLang = () => lang;
 

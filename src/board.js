@@ -114,6 +114,25 @@ export class Board {
     return null;
   }
 
+  // First legal move whose result passes test(groups, tiles): groups are the matches it makes (each with the tiles in
+  // them), tiles the two pieces swapped. Combo swaps are tested with no groups. Used by the tutorial hints.
+  findMoveWhere(test) {
+    for (let r = 0; r < this.n; r++) for (let c = 0; c < this.n; c++) {
+      const a = { r, c };
+      if (!this.movable(a)) continue;
+      for (const b of [{ r, c: c + 1 }, { r: r + 1, c }]) {
+        if (!this.movable(b)) continue;
+        const tiles = [this.get(a.r, a.c), this.get(b.r, b.c)];
+        if (this.isCombo(a, b)) { if (test([], tiles)) return [a, b]; continue; }
+        this.swap(a, b);
+        const gs = this.findGroups().map(g => ({ ...g, tiles: g.cells.map(p => this.get(p.r, p.c)) }));
+        this.swap(a, b);
+        if (gs.length && test(gs, tiles)) return [a, b];
+      }
+    }
+    return null;
+  }
+
   // Shuffle the free tiles (hazard tiles stay put) until there is a move and no ready match.
   shuffle() {
     const free = [];

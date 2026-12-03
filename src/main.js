@@ -17,6 +17,7 @@ const canvas = document.getElementById('game'), ctx = canvas.getContext('2d');
 const DEV = false;
 const PERF = DEV && /[?&]perf\b/.test(location.search);
 const SAVE_KEY = 'esm_save_v1';
+const TUT_STEPS = ['swap', 'counter', 'hazard', 'heart', 'bomb'];   // tutorial steps, see Battle.startGuide
 // env(safe-area-inset-*) only resolves inside real properties, so read it from a probe element's padding.
 const safeProbe = document.createElement('div');
 safeProbe.style.cssText = 'position:fixed;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)';
@@ -55,8 +56,15 @@ function loadImages(names, onEach) {
 const levelImages = li => { const L = LEVELS[li]; return L ? [L.bg, ...POSES.map(p => `${L.boss}_${p}`)] : []; };
 
 function loadSave() {
-  try { const s = JSON.parse(localStorage.getItem(SAVE_KEY)); if (s && Array.isArray(s.stars)) return s; } catch (_) { /* private mode */ }
-  return { stars: [], sound: true, lang: null };
+  try {
+    const s = JSON.parse(localStorage.getItem(SAVE_KEY));
+    if (s && Array.isArray(s.stars)) {
+      // saves from before the tutorial (2026-12-03): a player who has beaten level 1 already knows the basics
+      if (!s.tut || typeof s.tut !== 'object') s.tut = s.stars[0] > 0 ? Object.fromEntries(TUT_STEPS.map(k => [k, 1])) : {};
+      return s;
+    }
+  } catch (_) { /* private mode */ }
+  return { stars: [], sound: true, lang: null, tut: {} };
 }
 
 const game = {
@@ -65,6 +73,12 @@ const game = {
   persist() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(this.save)); } catch (_) { /* ignore */ } },
   saveResult(li, stars) { this.save.stars[li] = Math.max(this.save.stars[li] || 0, stars); this.persist(); },
   unlocked(li) { return li === 0 || (this.save.stars[li - 1] || 0) > 0; },   // progress lock
+  // tutorial steps already shown (saved), and the pause-menu switch that shows them all again
+  tutSeen(k) { return !!this.save.tut[k]; },
+  tutMark(k) { if (!this.save.tut[k]) { this.save.tut[k] = 1; this.persist(); } },
+  tutReset() { this.save.tut = {}; this.persist(); },
+  // mouse or touch, for the tutorial's cursor or finger: a guess until the first press, then what was really used
+  pointer: matchMedia('(hover: hover) and (pointer: fine)').matches ? 'mouse' : 'touch',
   toggleSound() { this.sfx.on = !this.sfx.on; this.save.sound = this.sfx.on; this.persist(); },
   action(act, li) {
     if (this.loadingLevel != null) return;
@@ -97,17 +111,22 @@ const game = {
     // a long session kept every boss and stage it had ever loaded)
     this.recent = [li, ...(this.recent || []).filter(k => k !== li)].slice(0, 3);
     const keep = new Set([...this.recent, li + 1].flatMap(k => levelImages(k)));
+    POSES.forEach(p => keep.add(`${boss}_${p}`));     // a stand-in boss's poses are in use too
     const levelArt = k => { const i = k.lastIndexOf('_'); return (BOSSES[k.slice(0, i)] && POSES.includes(k.slice(i + 1))) || (k.startsWith('bg_') && k !== 'bg_forest'); };
     for (const k of Object.keys(this.img)) if (levelArt(k) && !keep.has(k)) { delete this.img[k]; loading.delete(k); }
     loadImages(levelImages(li + 1));      // warm the next level while this one plays
   },
   showMap() { this.levelToken = (this.levelToken || 0) + 1; this.loadingLevel = null; platform.stop(); this.scene = new MapScene(this); },
   async setLanguage(l) {
-    await setLang(l); setFontFor(getLang()); this.save.lang = getLang(); this.persist();
+    const from = this.scene;
+    const ok = await setLang(l);
+    if (ok === null) return;                              // a later pick replaced this one
+    if (!ok) { this.toast(t('load_failed')); return; }    // keep the saved choice
+    setFontFor(getLang()); this.save.lang = getLang(); this.persist();
     document.title = t('title');
-    this.showMap();
+    if (this.scene === from && this.loadingLevel == null) this.showMap();   // never pull the player out of a fight
   },
-  toast(text) { this.toastMsg = { text, t: 2.6 }; this.sfx.play('nope'); },
+  toast(text, sound = 'nope') { this.toastMsg = { text, t: 2.6 }; if (sound) this.sfx.play(sound); },
 };
 game.sfx.on = game.save.sound !== false;
 game.sfx.preload(SAMPLE_NAMES);
@@ -293,27 +312,37 @@ function toDesign(e) {
 }
 // Only the pointer that started an action drives it (a second finger is ignored), and a cancelled touch (system
 // gesture, incoming call, palm) only clears the state: it used to count as a release and could swap or open a level.
+// A lost pointerup (app backgrounded mid-touch, capture lost) must not lock input forever: a new primary pointer
+// means no other finger is down, so the old one is over and the new one takes over.
 let activePointer = null;
+function endPointer() { if (activePointer === null) return; activePointer = null; game.scene?.input('cancel', 0, 0); }
 canvas.addEventListener('pointerdown', e => {
+  if (platform.adActive) return;   // before unlock(): a rebuild during an ad would play music over it
   game.sfx.unlock();
-  if (platform.adActive) return;
-  if (activePointer !== null && activePointer !== e.pointerId) return;
-  activePointer = e.pointerId; canvas.setPointerCapture?.(e.pointerId);
+  game.pointer = e.pointerType === 'mouse' ? 'mouse' : 'touch';
+  if (activePointer !== null && activePointer !== e.pointerId) { if (!e.isPrimary) return; endPointer(); }
+  activePointer = e.pointerId;
+  try { canvas.setPointerCapture(e.pointerId); } catch (_) { /* pointer already gone: still handle this press */ }
   const p = toDesign(e); game.scene?.input('down', p.x, p.y);
 });
 canvas.addEventListener('pointermove', e => { if (e.pointerId !== activePointer) return; const p = toDesign(e); game.scene?.input('move', p.x, p.y); });
 canvas.addEventListener('pointerup', e => { if (e.pointerId !== activePointer) return; activePointer = null; const p = toDesign(e); game.scene?.input('up', p.x, p.y); });
-canvas.addEventListener('pointercancel', e => { if (e.pointerId !== activePointer) return; activePointer = null; game.scene?.input('cancel', 0, 0); });
+canvas.addEventListener('pointercancel', e => { if (e.pointerId === activePointer) endPointer(); });
+canvas.addEventListener('lostpointercapture', e => { if (e.pointerId === activePointer) endPointer(); });
 window.addEventListener('resize', resize);
 
 // PERF-2: pause everything while hidden; battles also open the pause menu so nothing is lost.
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { game.sfx.suspend(); if (game.scene instanceof Battle && game.scene.state === 'play' && !game.scene.paused) game.scene.setPaused(true); }
+  if (document.hidden) { endPointer(); game.sfx.suspend(); if (game.scene instanceof Battle && game.scene.state === 'play' && !game.scene.paused) game.scene.setPaused(true); }
   else { last = performance.now(); game.sfx.unlock(false); }   // no touch yet: only try to resume; the first touch rebuilds
 });
 // iOS interrupts audio without hiding the page (Control Center, Notification Center, calls, other apps' audio):
 // mark it for a rebuild on blur/pagehide, try a resume on focus/pageshow; the next touch rebuilds if needed.
-window.addEventListener('blur', () => game.sfx.interrupted());
+// On the web a blur is usually just a click outside the game (Poki page, another window) with the audio still running:
+// rebuilding there restarted the music, so the web only marks a context that really stopped. The iOS app keeps the
+// unconditional mark (its blur only comes from system interruptions, which can leave a "running" but silent context).
+const NATIVE = location.protocol === 'capacitor:';
+window.addEventListener('blur', () => { endPointer(); if (NATIVE || game.sfx.ctx?.state !== 'running') game.sfx.interrupted(); });
 window.addEventListener('pagehide', () => game.sfx.interrupted());
 window.addEventListener('focus', () => game.sfx.unlock(false));
 window.addEventListener('pageshow', () => game.sfx.unlock(false));
@@ -330,7 +359,7 @@ function frame(now) {
   if ((safeCheck += dt) > 1) { safeCheck = 0; const pt = getComputedStyle(safeProbe).paddingTop; if (pt !== lastSafe) { lastSafe = pt; resize(); } }
   if (!game.qaHold) game.scene?.update(dt);
   // a paused fight is a still picture: draw it once, then skip redraws until something changes (Codex audit P2)
-  const still = game.scene && game.scene.paused && !(game.toastMsg && game.toastMsg.t > 0);
+  const still = game.scene && game.scene.paused && !(game.toastMsg && game.toastMsg.t > 0) && game.loadingLevel == null;
   if (still && game.stillDrawn === game.scene) return;
   game.stillDrawn = still ? game.scene : null;
   render();
@@ -342,6 +371,10 @@ function render() {
   ctx.setTransform(game.scale, 0, 0, game.scale, game.ox, 0);
   ctx.save(); ctx.beginPath(); ctx.rect(0, 0, game.DW, game.DH); ctx.clip();
   game.scene?.draw(ctx);
+  if (game.loadingLevel != null && game.scene instanceof Battle) {   // retry / next on a slow network: show it is working
+    const T = performance.now() / 1000; ctx.save(); ctx.lineWidth = 14; ctx.lineCap = 'round'; ctx.strokeStyle = '#FFE7A3';
+    ctx.beginPath(); ctx.arc(game.DW / 2, game.DH * 0.45 - 400, 46, T * 6, T * 6 + 1.6); ctx.stroke(); ctx.restore();
+  }
   if (game.toastMsg && game.toastMsg.t > 0) {
     const m = game.toastMsg; ctx.save(); ctx.globalAlpha = Math.min(1, m.t * 2);
     const cx = game.DW / 2; rr(ctx, cx - 420, game.DH * 0.5 - 60, 840, 120, 40); ctx.fillStyle = 'rgba(20,14,50,0.9)'; ctx.fill();
